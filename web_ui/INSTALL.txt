@@ -1,0 +1,9 @@
+SYLLABLIST CUSTOM WEB UI ADD-ON
+
+1. Extract the web_ui folder into the root of your existing RAG-syllablist repository (beside pyproject.toml).
+2. Open a terminal in that repository root.
+3. Run: uv pip install -r web_ui/backend/requirements.txt
+4. Run: uv run python -m uvicorn web_ui.backend.main:app --host 127.0.0.1 --port 8000
+5. Open: http://127.0.0.1:8000
+
+Keep your existing root .env file private. Do not run qdrant_setup.py for this UI.
