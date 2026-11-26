@@ -372,3 +372,106 @@ Conversation history is held in the messages list while the current chat process
 ---
 
 Built as a playlist-focused RAG mini-project using transcript retrieval and grounded LLM responses.
+
+
+## RAG Evaluation
+
+Syllablist includes a separate evaluation workflow for measuring the quality of its retrieval and answer-generation stages. The evaluation code runs independently from the interactive chatbot. It uses the existing Qdrant collection, embedding model, Groq credentials, and course transcript data; it does not require changes to the existing `chat.py`, `search.py`, `embedding_index.py`, or `qdrant_setup.py` files.
+
+### Evaluation dataset
+
+The evaluation dataset was prepared from the playlist's pre-generated `data/chunks/chunks.json` transcript chunks.
+
+Two datasets are maintained:
+
+- `data/evaluation_dataset.json` — **81 answerable questions** covering all **36 course videos**.
+- `data/unanswerable_dataset.json` — **10 questions** whose answers are intentionally outside the supplied course material. These are reserved for a separate abstention test.
+
+The answerable questions cover factual, conceptual, procedural, comparison, and multi-video question types. Each record includes a question, a reference answer, relevant video IDs, relevant chunk IDs, source video titles, difficulty/type labels, and supporting transcript evidence. The extra source annotations make it possible to audit the references and add more precise retrieval metrics later.
+
+Example answerable record structure:
+
+```json
+{
+  "id": "RAG-001",
+  "question": "According to the speaker, what does an AI Engineer in a company primarily do?",
+  "reference": "The speaker describes an AI Engineer as someone who uses existing AI models, agents, LLMs, RAG and vector databases to build and deploy products for a company, rather than developing a new foundational model.",
+  "relevant_video_ids": ["ahaLgJr3HcU"],
+  "relevant_chunk_ids": ["ahaLgJr3HcU:93"]
+}
+```
+
+The unanswerable dataset is kept separate because the initial evaluation runner is designed for questions that have reference answers. It does not yet calculate abstention accuracy or measure whether the assistant correctly refuses to answer unsupported questions.
+
+### Evaluation metrics
+
+The evaluation workflow is designed to calculate the following Ragas metrics:
+
+| Metric | What it measures | What a higher score indicates |
+|---|---|---|
+| Context Precision | Whether relevant retrieved chunks are ranked ahead of irrelevant chunks | More relevant information appears near the top of retrieval results |
+| Context Recall | Whether the retrieved context contains the information needed to support the reference answer | Fewer necessary facts are missed during retrieval |
+| Faithfulness | Whether claims in the generated answer are supported by the retrieved context | The answer is better grounded in the supplied course excerpts |
+| Answer Relevancy | Whether the generated answer addresses the user's question | The answer is more directly relevant to the question |
+| Factual Correctness | Whether the generated answer agrees with the reference answer | The answer contains fewer factual disagreements with the expected answer |
+
+In addition, the starter runner calculates **Source Video Hit@5**, a simple project-specific check that returns 1 when at least one expected video ID appears among the five retrieved chunks, and 0 otherwise. This is only a coarse source-video check; it is not a substitute for chunk-level retrieval metrics such as Hit@K, Recall@K, Mean Reciprocal Rank (MRR), or normalized Discounted Cumulative Gain (nDCG).
+
+### Evaluation setup
+
+The evaluator is a standalone script placed in the project root:
+
+```text
+Playlist-RAG/
+├── data/
+│   ├── chunks/
+│   │   └── chunks.json
+│   ├── evaluation_dataset.json
+│   └── unanswerable_dataset.json
+├── evaluation.py
+├── search.py
+├── embedding_index.py
+└── ...
+```
+
+Install the pinned evaluation dependency from the project root:
+
+```bash
+uv add "ragas==0.4.3"
+```
+
+This updates `pyproject.toml` and `uv.lock`; commit both dependency files along with the new evaluation files. The evaluator uses the existing `.env` variables:
+
+- `QDRANT_URL`
+- `QDRANT_API_KEY`
+- `GROQ_API_KEY`
+
+The `syllablist` Qdrant collection must already exist and contain the indexed chunks. The evaluator queries this collection; it does not need to recreate or reset it. **Do not run `qdrant_setup.py` just to perform evaluation**, because that script deletes and recreates the collection.
+
+After the evaluation script has been checked against the installed Ragas API, run it from the project root:
+
+```bash
+uv run python evaluation.py
+```
+
+The intended runner processes each answerable question by retrieving the top five chunks, generating an answer with the configured Groq model, and scoring the question, reference answer, generated answer, and retrieved contexts. It writes timestamped JSON and CSV reports into a new `evaluation_results/` directory.
+
+### Evaluation implementation notes and limitations
+
+- The evaluator is separate from the interactive chatbot. Evaluation dependencies or evaluation-script errors therefore do not require changes to the existing chatbot source files.
+- The evaluator reuses the project's `all-MiniLM-L6-v2` embedding model, Qdrant collection `syllablist`, top-five retrieval setting, and Groq model `openai/gpt-oss-120b`.
+- The same Groq model is used for answer generation and as the LLM judge in the starter setup. This is convenient for a learning project, but an independent evaluator model or human review would provide a stronger assessment.
+- Evaluation sends additional requests to Groq and therefore consumes API usage. The first run may also download/cache the evaluator's Hugging Face embedding model.
+- The starter runner reads `data/evaluation_dataset.json`. It does not yet consume `data/unanswerable_dataset.json` or calculate abstention accuracy.
+- The starter `Source Video Hit@5` check uses `relevant_video_ids`. Although `relevant_chunk_ids` are included in the dataset, the starter runner does not yet use them to calculate chunk-level Hit@K, Recall@K, MRR, or nDCG.
+- The evaluation examples are generated from automatic speech-recognition transcripts. Review the question references and evidence against the source transcripts (and, where possible, the original videos) before treating the results as a formal benchmark.
+- The dataset is a useful initial benchmark for a course/portfolio project, but 81 questions do not cover every chunk, phrasing, or retrieval edge case. For a stronger benchmark, expand toward 120–180 answerable questions, add paraphrased and multi-hop questions, and have a human verify every reference and evidence annotation.
+- The Ragas 0.4 collections API uses asynchronous metric scoring with `await metric.ascore(...)`. `AnswerRelevancy` requires `user_input` and `response`; retrieved contexts are not an input to that metric. Ensure the standalone evaluator follows the API for the pinned Ragas version before running a full evaluation. See the [Ragas v0.4 migration guide](https://docs.ragas.io/en/v0.4.3/howtos/migrations/migrate_from_v03_to_v04/) for the scoring interface and metric input requirements.
+
+### Recommended next evaluation improvements
+
+1. Add a separate abstention evaluation for the 10 unanswerable questions, measuring whether the assistant correctly declines to answer unsupported questions.
+2. Use `relevant_chunk_ids` to calculate chunk-level Hit@K, Recall@K, MRR, and nDCG.
+3. Compare retrieval settings such as top-3, top-5, and top-8 while keeping the evaluation questions unchanged.
+4. Review per-question scores and retrieved chunks, not just the overall averages, to identify whether errors come from retrieval or answer generation.
+5. Keep the evaluation dataset fixed while changing one pipeline component at a time so that score comparisons remain meaningful.

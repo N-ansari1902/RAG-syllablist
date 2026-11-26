@@ -1,0 +1,2172 @@
+[
+  {
+    "id": "RAG-001",
+    "question": "According to the speaker, what does an AI Engineer in a company primarily do?",
+    "reference": "The speaker describes an AI Engineer as someone who uses existing AI models, agents, LLMs, RAG and vector databases to build and deploy products for a company, rather than developing a new foundational model.",
+    "relevant_video_ids": [
+      "ahaLgJr3HcU"
+    ],
+    "relevant_chunk_ids": [
+      "ahaLgJr3HcU:93"
+    ],
+    "source_video_titles": [
+      "I Will Make You An AI Engineer In 10 Weeks | No Maths No Theory"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ahaLgJr3HcU:93",
+        "excerpt": "The AI engineer you are talking about is not making an open AI model and is making an anthropic model. Other than them, the company that is using AI, the AI engineer they need is the one who uses AI, uses agents, uses LLM, uses RAG, uses VectorDB to make a product in its center and deploy it. That is what the AI engineer means. And we will correct this thing now because you kno"
+      }
+    ]
+  },
+  {
+    "id": "RAG-002",
+    "question": "What outcomes does the speaker say the course cannot guarantee, and what does it promise instead?",
+    "reference": "The speaker says the course cannot guarantee a job, a certification or a high salary package after a short period of study. It can promise to teach the education and skills needed to understand and work in the field.",
+    "relevant_video_ids": [
+      "ahaLgJr3HcU"
+    ],
+    "relevant_chunk_ids": [
+      "ahaLgJr3HcU:168",
+      "ahaLgJr3HcU:190"
+    ],
+    "source_video_titles": [
+      "I Will Make You An AI Engineer In 10 Weeks | No Maths No Theory"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ahaLgJr3HcU:168",
+        "excerpt": "Vector DB, MCP, Deployment, LLMs, Open Source LLMs, API LLMs. We will teach you everything. We will prepare you for any AI interview of any company. This is what we think. Now, we will not be able to promise you anything. See, we cannot promise you a job. We cannot promise you a certification because I do not have any company. We will not be able to promise you that your... 35-"
+      },
+      {
+        "chunk_id": "ahaLgJr3HcU:190",
+        "excerpt": "35-40 lakhs package will be required after 2 months of studying. We can't do all that because they are all lies. What can we promise you? We will teach you the education required to know this package. There can't be any promise beyond that and we shouldn't do it because we don't want to lie to you. Now, what do you need for this? You don't need anything. You need a pen, a rough"
+      }
+    ]
+  },
+  {
+    "id": "RAG-003",
+    "question": "Who is the AI Engineer course intended for, according to the introduction?",
+    "reference": "It is intended for people still in college or at a beginner level, people with roughly one to three years of experience who want to move into an AI-related domain, and people in service companies who want to work on AI projects. The speaker says it is not aimed at people seeking a PhD or deep AI-mathematics research training.",
+    "relevant_video_ids": [
+      "ruxb9RjAv4E"
+    ],
+    "relevant_chunk_ids": [
+      "ruxb9RjAv4E:191"
+    ],
+    "source_video_titles": [
+      "Free AI Engineer Course | 8 Weeks | Episode 01: Intro + Setup"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ruxb9RjAv4E:191",
+        "excerpt": "from one to three years of experience, you want to switch to an AI-related domain, this is a course for you. Or those who are working in service-based companies and they feel that whatever is happening in my company, AI-based development or AI-based projects are going on, we have to get into that somehow. This is for them. Those who want to do PhD in AI, those who want to under"
+      }
+    ]
+  },
+  {
+    "id": "RAG-004",
+    "question": "Which basic tools and online services does the speaker introduce for setting up the learning environment?",
+    "reference": "The setup includes Python, Visual Studio Code and its Python-related extensions, Git, a terminal and uv. The speaker also introduces cloud-based Groq and Qdrant accounts for later course work.",
+    "relevant_video_ids": [
+      "ruxb9RjAv4E"
+    ],
+    "relevant_chunk_ids": [
+      "ruxb9RjAv4E:430",
+      "ruxb9RjAv4E:455"
+    ],
+    "source_video_titles": [
+      "Free AI Engineer Course | 8 Weeks | Episode 01: Intro + Setup"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ruxb9RjAv4E:430",
+        "excerpt": "For this, we will use the cloud version of Grok and we will use a thing called Quadrant. You will get these two things in the next setup part. You don't have to do any setup. It is cloud, cloud means it is on cloud, it is online. You just have to go there and make an account and note your API. What happens with that is that it will be very easy for you to learn. For Ollama, you"
+      },
+      {
+        "chunk_id": "ruxb9RjAv4E:455",
+        "excerpt": "I don't know if it will work for you or not. You don't have to do anything in the cloud. You have to go to the website, create an account and paste the API. We will make you do the setup part in the future. It takes more than 2-3 minutes. What will be the setup in today's setup? We will make you set up 5-6 things. Basic-basic. For example, we will install Python. We will instal"
+      }
+    ]
+  },
+  {
+    "id": "RAG-005",
+    "question": "What two fields does the speaker say a message object contains when sent to an LLM?",
+    "reference": "A message contains a role, which identifies who is speaking, and the message content or prompt, which contains what is being said or asked.",
+    "relevant_video_ids": [
+      "Vl2WcqdizZ0"
+    ],
+    "relevant_chunk_ids": [
+      "Vl2WcqdizZ0:1808",
+      "Vl2WcqdizZ0:1121"
+    ],
+    "source_video_titles": [
+      "Episode 02: Understand Your First LLM Call | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Vl2WcqdizZ0:1808",
+        "excerpt": "Now you have to make a message. To make a message, you have to make a dictionary in Python. How do you make a dictionary? Message is equal to, give a curly brace. Now message only needs two things. Message needs a role. What will you give in the role? Whatever role you make. This one. This role and this role came here. Next thing it needs is, Prompt. The next thing it needs is"
+      },
+      {
+        "chunk_id": "Vl2WcqdizZ0:1121",
+        "excerpt": "Act like a content creation specialist and tell me what is wrong. So all these prompts are a system level. That you are this, we are already setting you that you behave like this in the whole chat. These types of things are called system role. System role is not necessary but user and assistant role is going to be useful in the future. So keep these two things in mind. So what"
+      }
+    ]
+  },
+  {
+    "id": "RAG-006",
+    "question": "Why does the API use a list of message objects even when the user wants to send only one message?",
+    "reference": "The speaker explains that the API expects an array or list of messages. Each message carries a role and its content, and the list format also supports sending a sequence of messages rather than a single standalone string.",
+    "relevant_video_ids": [
+      "Vl2WcqdizZ0"
+    ],
+    "relevant_chunk_ids": [
+      "Vl2WcqdizZ0:1861"
+    ],
+    "source_video_titles": [
+      "Episode 02: Understand Your First LLM Call | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Vl2WcqdizZ0:1861",
+        "excerpt": "Grog does not need one message. He needs a list of messages. He needs an array of messages. Grog tells you to ask whatever you want to ask. Even though you want to ask only one message. Here you have to ask only one thing. Do you know Pratyush Narayan? You will say let's ask this only. Why make a list? List means? What do you mean by a lot of messages? Role and prompt, role and"
+      }
+    ]
+  },
+  {
+    "id": "RAG-007",
+    "question": "What are the three message roles discussed in the lesson, and what does each represent?",
+    "reference": "The user role represents the person asking a question, the assistant role represents the LLM response, and the system role sets the model’s overall identity, purpose or behavioural instructions for the conversation.",
+    "relevant_video_ids": [
+      "aF0IK2sIQyY"
+    ],
+    "relevant_chunk_ids": [
+      "aF0IK2sIQyY:238",
+      "aF0IK2sIQyY:209"
+    ],
+    "source_video_titles": [
+      "Ep 03: I Love You! System Role + Temperature | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "aF0IK2sIQyY:238",
+        "excerpt": "Chat GPT gives you the answer or LLM gives you the answer as an assistant. That means you are a user and chat GPT is an assistant. Apart from this, there is a third role which is called system role. What is system role? System role tells LLM what is the main work of system role. You have to send a message with system role. Those two things will tell LLM who you are. Who are you"
+      },
+      {
+        "chunk_id": "aF0IK2sIQyY:209",
+        "excerpt": "Welcome to Day 3 of AI Engineer series. Let's start quickly. First of all, let's talk about system role. In yesterday's lecture, if you remember, we told you that in LLM, there is not only message, there is also role of message. And there are three types of roles. Which three types? First of all, there is user role. Consider this as default role. User means you. Whatever messag"
+      }
+    ]
+  },
+  {
+    "id": "RAG-008",
+    "question": "What does temperature control in the LLM, and how does a higher value affect responses?",
+    "reference": "Temperature controls how creative or varied the LLM is. The speaker describes a temperature of zero as a safer, more predictable choice and explains that increasing temperature makes the model more creative and less likely to choose the obvious response.",
+    "relevant_video_ids": [
+      "aF0IK2sIQyY"
+    ],
+    "relevant_chunk_ids": [
+      "aF0IK2sIQyY:648",
+      "aF0IK2sIQyY:816"
+    ],
+    "source_video_titles": [
+      "Ep 03: I Love You! System Role + Temperature | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "aF0IK2sIQyY:648",
+        "excerpt": "Did you understand? There is no need to understand more than this. Let's move on to temperature. Now let's talk about temperature. Temperature means temperature. What is the direct meaning of temperature? You are altering the personality of the LLM. In the system, you were altering the role of the LLM. You were altering the post of the LLM. Here it is the same LLM. You have not"
+      },
+      {
+        "chunk_id": "aF0IK2sIQyY:816",
+        "excerpt": "When you start increasing the temperature, your LLM starts getting creative. Now, it doesn't take a safe choice. Now, it will give you something else. For example, in that girl's example, if you tell her, son, Sunday or Monday, then the safe choice is according to that girl that she should say Tuesday. Now, she will think of something else. Tuesday is the most obvious answer. I"
+      }
+    ]
+  },
+  {
+    "id": "RAG-009",
+    "question": "How does the speaker explain what a token is?",
+    "reference": "A token is not necessarily a whole word; it can be a reusable part or subpart of a word. The text is broken into tokens and those tokens are converted into numbers for the model to process.",
+    "relevant_video_ids": [
+      "e7oU6ZCvRrw"
+    ],
+    "relevant_chunk_ids": [
+      "e7oU6ZCvRrw:1258"
+    ],
+    "source_video_titles": [
+      "Episode 04 : Tokens Explained | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "e7oU6ZCvRrw:1258",
+        "excerpt": "Bangalore is a bigger word than Pratyush. Pratyush has 8 letters. Bangalore has 9 letters. Even then, how much money did the Bangalore person take? One rupee and the Pratyush writer took 3 rupees. This concept is called tokenizing. A word has small reusable parts. Which means that the chat GPT knows. Which means that he understands. To break in it. And then this token is conver"
+      }
+    ]
+  },
+  {
+    "id": "RAG-010",
+    "question": "What are prompt tokens, completion tokens and total tokens in an LLM call?",
+    "reference": "Prompt tokens represent the tokens in the input prompt, completion tokens represent the tokens in the model response, and total tokens are the sum of those two counts. The lesson connects token usage with the cost of running a prompt.",
+    "relevant_video_ids": [
+      "e7oU6ZCvRrw"
+    ],
+    "relevant_chunk_ids": [
+      "e7oU6ZCvRrw:2159",
+      "e7oU6ZCvRrw:2242"
+    ],
+    "source_video_titles": [
+      "Episode 04 : Tokens Explained | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "e7oU6ZCvRrw:2159",
+        "excerpt": "Let's run it and see if it is working properly. Nothing has been printed yet. We are simply sending three prompts to the GROK and see if there is any error. There will be no error. Now we will show you how the token is printed. As we told you that there are two types of tokens. One token which will be converted into your prompt token and its response will be converted into a to"
+      },
+      {
+        "chunk_id": "e7oU6ZCvRrw:2242",
+        "excerpt": "Prompt tokens. How many tokens will your prompt be converted into? Okay, very good. What will you print in the last? Total. Total tokens. It means the sum of these two. There is no need to print the total. See, there is no limit in this. But what will be the total tokens? Prompt tokens plus completion tokens. How much will your total cost to run that prompt? It means how much m"
+      }
+    ]
+  },
+  {
+    "id": "RAG-011",
+    "question": "What problem does Pydantic solve when asking an LLM to return structured information?",
+    "reference": "Pydantic lets the developer define the fields and data types required in the output. The LLM response can then be constrained to the expected structure, such as a JSON object with specified fields, instead of an unrestricted story or paragraph.",
+    "relevant_video_ids": [
+      "j7Re_09T-co"
+    ],
+    "relevant_chunk_ids": [
+      "j7Re_09T-co:1262",
+      "j7Re_09T-co:1288"
+    ],
+    "source_video_titles": [
+      "Ep:05-Pydantic+JSON | AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "j7Re_09T-co:1262",
+        "excerpt": "Pydantic is a library in which you can tell your program that we need these four things, we need this, this, this, this, these four things. Your LLM will give any response, no matter how many stories your LLM has made in the beginning, the final response that it will have, it will fill these four things. We will convert these four things into JSON format and we will also read i"
+      },
+      {
+        "chunk_id": "j7Re_09T-co:1288",
+        "excerpt": "So, what is Pydantic? Pydantic is a way to tell your program or whatever you are writing about LLM that what do we need? For example, right now you know that we need three things Name, Email and Issue But how will we tell them? There should be some way to tell them that we need these three things To tell our output, to tell LLM that don't make your output a story Give us a JSON"
+      }
+    ]
+  },
+  {
+    "id": "RAG-012",
+    "question": "In the number-plate example, how does structured JSON differ from a free-form text response?",
+    "reference": "A free-form response records the information as an ordinary sentence. Structured JSON stores the information in named fields, such as a person’s name and vehicle number plate, making the data more structured and easier for a program or reader to work with.",
+    "relevant_video_ids": [
+      "j7Re_09T-co"
+    ],
+    "relevant_chunk_ids": [
+      "j7Re_09T-co:1141"
+    ],
+    "source_video_titles": [
+      "Ep:05-Pydantic+JSON | AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "comparison",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "j7Re_09T-co:1141",
+        "excerpt": "Note down the number plate of the car. As a watchman, you can also write a line in your diary that Pratyush came at 2 o'clock and 0XXO came from the DL car. You can also write a simple string. What you can do in your diary is that as soon as a car comes, you just note down two things. You note down the name Pratyush. Pratyush, and number plate, number plate, anything, DLXE7338."
+      }
+    ]
+  },
+  {
+    "id": "RAG-013",
+    "question": "What does the LLM Resume Evaluator mini project do?",
+    "reference": "An HR user supplies a job description, and the project reads candidate resumes from files, extracts their information into structured data and uses an LLM to compare the resumes with the job requirements.",
+    "relevant_video_ids": [
+      "9Ojj6tTYI9c"
+    ],
+    "relevant_chunk_ids": [
+      "9Ojj6tTYI9c:0",
+      "9Ojj6tTYI9c:1893"
+    ],
+    "source_video_titles": [
+      "Ep 06: Our First AI Mini Project | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "9Ojj6tTYI9c:0",
+        "excerpt": "Hello guys, today's lecture is very interesting. Today is the last day of week 1, day 7. And today we will make a mini project. In the last part of the last video, we gave you a homework that we don't know whether people watch the video till the end or not. But we gave a homework that whatever we have learned in this week, use that to make an LLM Resume Evaluator. What will hap"
+      },
+      {
+        "chunk_id": "9Ojj6tTYI9c:1893",
+        "excerpt": "According to pdf or doc, it will either send it in read pdf or doc. And it will return you a simple string and give you a resume. Okay. Part 4. Reading the actual resume. We will take a file path. First of all, you will need a resume in a folder. You will put a for loop on it. And every file path will have your resume. First of all, how will you get the resume text? By passing"
+      }
+    ]
+  },
+  {
+    "id": "RAG-014",
+    "question": "What two main things does the project’s MatchResult contain, and what can its details include?",
+    "reference": "MatchResult contains a score between 0 and 100 and a details object. The details can include strengths, weaknesses, a final verdict and comments about the comparison.",
+    "relevant_video_ids": [
+      "9Ojj6tTYI9c"
+    ],
+    "relevant_chunk_ids": [
+      "9Ojj6tTYI9c:1598"
+    ],
+    "source_video_titles": [
+      "Ep 06: Our First AI Mini Project | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "9Ojj6tTYI9c:1598",
+        "excerpt": "We mainly need two things. First of all, we need a score which is between 0 to 100 and we need its details. What do we need? We need its details. So the score can be float and the details can be a dictionary. A lot of things can be included in the details. For example, it can be in the details that what is this match result? What will be the result by comparing? We have underst"
+      }
+    ]
+  },
+  {
+    "id": "RAG-015",
+    "question": "What is the difference between zero-shot, one-shot and few-shot prompting in the lesson?",
+    "reference": "Zero-shot prompting gives the LLM no example, one-shot gives it one example of the desired response, and few-shot gives it multiple examples to demonstrate the expected pattern.",
+    "relevant_video_ids": [
+      "hveoP-ioP9I"
+    ],
+    "relevant_chunk_ids": [
+      "hveoP-ioP9I:1151",
+      "hveoP-ioP9I:1178"
+    ],
+    "source_video_titles": [
+      "Ep 07: Prompt Engineering in 30 mins | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "comparison",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "hveoP-ioP9I:1151",
+        "excerpt": "So this is the output format. The next one is called zero-shot or one-shot or it is called an example. What is it called? Example. Now let's give a real example to LLM. For example, let's say someone says that I have more money deducted than my laptop's price. So this is the billing issue. You have to give the answer in this way. This is called one-shot. If you don't give any e"
+      },
+      {
+        "chunk_id": "hveoP-ioP9I:1178",
+        "excerpt": "If you don't give any example, if you omit it, then it is called zero-shot. Meaning, you are not giving any example to LLM to explain what to do. If you give one example, then it is called that you are giving one-shot prompt to LLM. That brother, look, take it for example. If there is any issue, then you have to answer in one word. So, LLM will understand more. He will try to c"
+      }
+    ]
+  },
+  {
+    "id": "RAG-016",
+    "question": "Why does the speaker recommend adding constraints and a clear output format to a prompt?",
+    "reference": "Constraints limit the model to the allowed task or categories, while an output format tells it exactly how to structure the response. These instructions make the answer more controlled and easier for downstream code or users to handle.",
+    "relevant_video_ids": [
+      "hveoP-ioP9I"
+    ],
+    "relevant_chunk_ids": [
+      "hveoP-ioP9I:1064",
+      "hveoP-ioP9I:1105",
+      "hveoP-ioP9I:272"
+    ],
+    "source_video_titles": [
+      "Ep 07: Prompt Engineering in 30 mins | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "hveoP-ioP9I:1064",
+        "excerpt": "is it an HR issue? No, we don't want HR issues, we don't want to delete it. We want to classify it in three types of issues. And, and, if, if, what else can we give as a constraint? We, I mean, you don't want to solve unrelated issues, completely unrelated issues. Completely unrelated issues. Okay, we will tell you this later. We will tell you the completely unrelated one later"
+      },
+      {
+        "chunk_id": "hveoP-ioP9I:1105",
+        "excerpt": "Output format, when we were reading JSON, the JSON episode was completely based on the output format. What do you want? You can tell in this that we want one word answer. We want one word answer. We have told you the constraints above. Billing, technical or return. You have to answer one of these three words. You don't have to put any punctuation. You don't have to put any back"
+      },
+      {
+        "chunk_id": "hveoP-ioP9I:272",
+        "excerpt": "When you are making an AI agent in production, when we taught you JSON, we told you that the answer of LLM will not be read by a person, a person reads chatgbt. The answer of LLM will go to some other code module and it will work. When we taught you Pydantic and JSON, we told you exactly the same thing that the answer of LLM will go to some other code file or some other functio"
+      }
+    ]
+  },
+  {
+    "id": "RAG-017",
+    "question": "What does ReAct mean in the AI-agent lesson?",
+    "reference": "ReAct means reasoning plus action. The model reasons about the user request and can take an action, such as calling an available tool, instead of only producing a text response.",
+    "relevant_video_ids": [
+      "solZdnrrtG4"
+    ],
+    "relevant_chunk_ids": [
+      "solZdnrrtG4:0",
+      "solZdnrrtG4:1069"
+    ],
+    "source_video_titles": [
+      "Episode 08: ReAct Intro to AI Agents | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "solZdnrrtG4:0",
+        "excerpt": "Hi guys, welcome to the episode 8 of the AI series. Today's topic is React. React doesn't mean JavaScript React. Some people might think that I am teaching JavaScript. No, React means, what happens in LLM? Reasoning plus action. This is one of the most important topics for any interview or any general AI development. Because what happens with React is that you are still reading"
+      },
+      {
+        "chunk_id": "solZdnrrtG4:1069",
+        "excerpt": "In today's day and age, in any modern AI agent, it is extensively used because in today's day and age, you can't make any modern tool by just using LLM. If you say that you only have LLM and it doesn't have any tool, then your answer will be wrong because people will ask what is the temperature today, then your LLM will not know. So in today's day and age, the extra tools at it"
+      }
+    ]
+  },
+  {
+    "id": "RAG-018",
+    "question": "In the ReAct loop, what is an observation and how should the agent use it?",
+    "reference": "An observation is the result returned by a tool after an action. The agent should wait for that result and base its next reasoning or answer on the actual tool output rather than guessing or inventing a tool result.",
+    "relevant_video_ids": [
+      "solZdnrrtG4"
+    ],
+    "relevant_chunk_ids": [
+      "solZdnrrtG4:1495"
+    ],
+    "source_video_titles": [
+      "Episode 08: ReAct Intro to AI Agents | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "solZdnrrtG4:1495",
+        "excerpt": "After that, stop. After that, stop. Let's say you called and asked what is the price of iPhone 17. Now, wait for a while. Let the answer come from there. From there, the answer came 1000. Never guess or invent a tool result. Means, you have to use the answer of the tool. You don't have to think from your mind. Let's say you ask what is the price of iPhone 17. Now, the person wi"
+      }
+    ]
+  },
+  {
+    "id": "RAG-019",
+    "question": "How does prompt chaining differ from giving an LLM tools and letting it decide which one to call?",
+    "reference": "In the example, prompt chaining fixes the order of the work in advance. The system decides the sequence of steps, rather than asking the LLM to choose the next tool at every step as in the described ReAct approach.",
+    "relevant_video_ids": [
+      "-aOdRksvZSo"
+    ],
+    "relevant_chunk_ids": [
+      "-aOdRksvZSo:1333"
+    ],
+    "source_video_titles": [
+      "Free AI Engineer Course | 8 Weeks | Episode 09: Prompt Chaining"
+    ],
+    "question_type": "comparison",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "-aOdRksvZSo:1333",
+        "excerpt": "We have decided these 4 steps in 4 steps of resume work. In react, you used to write tools. Do you know what react means? React means that you write the function of pdf reader. Write the function of taking out the score. Write the function of extraction. Write the function of emailing. And you give a big prompt to LLM. LLM thinks that what do we have to do now? First we have to"
+      }
+    ]
+  },
+  {
+    "id": "RAG-020",
+    "question": "What sequence of steps does the speaker give for the resume workflow in the prompt-chaining example?",
+    "reference": "The sequence is to extract information from the resume, extract the job description, match the resume against the job description, and then send an email or make a call based on the result.",
+    "relevant_video_ids": [
+      "-aOdRksvZSo"
+    ],
+    "relevant_chunk_ids": [
+      "-aOdRksvZSo:1333"
+    ],
+    "source_video_titles": [
+      "Free AI Engineer Course | 8 Weeks | Episode 09: Prompt Chaining"
+    ],
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "-aOdRksvZSo:1333",
+        "excerpt": "We have decided these 4 steps in 4 steps of resume work. In react, you used to write tools. Do you know what react means? React means that you write the function of pdf reader. Write the function of taking out the score. Write the function of extraction. Write the function of emailing. And you give a big prompt to LLM. LLM thinks that what do we have to do now? First we have to"
+      }
+    ]
+  },
+  {
+    "id": "RAG-021",
+    "question": "Why does the speaker say streaming improves the experience of a human-facing chatbot?",
+    "reference": "Streaming lets the user see the first part of the response sooner instead of waiting for the entire answer. The speaker says this makes the service feel more responsive because users perceive progress while the remaining output is generated.",
+    "relevant_video_ids": [
+      "U9za_updCsw"
+    ],
+    "relevant_chunk_ids": [
+      "U9za_updCsw:580",
+      "U9za_updCsw:673"
+    ],
+    "source_video_titles": [
+      "Ep 10: Streaming (Like ChatGPT) | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "U9za_updCsw:580",
+        "excerpt": "Why did it happen? Because humans, our psychology is that when the first item arrives, we rate it. When the first item arrives, we think that something is happening. Now we will wait. But when the last item arrives, it doesn't make much difference. If your first item arrives very late, then you will have a perception in your mind that it is a slow service. No matter that the ti"
+      },
+      {
+        "chunk_id": "U9za_updCsw:673",
+        "excerpt": "When we rate any service, if we do something to send everyone together, then we say, leave it, it's a useless service. But if it will keep coming gradually, you will keep reading it gradually, then your mind will be occupied. This is the same hotel example. There is no other reason for it. This thing has been done only for human experience, to make human experience like this. N"
+      }
+    ]
+  },
+  {
+    "id": "RAG-022",
+    "question": "Why does the lesson advise against streaming a JSON response that will be consumed by another program?",
+    "reference": "Streaming can expose an incomplete JSON object before all fields and closing syntax have arrived. A downstream program may try to parse that incomplete structure and fail, so the lesson recommends waiting for the complete JSON response in that case.",
+    "relevant_video_ids": [
+      "U9za_updCsw"
+    ],
+    "relevant_chunk_ids": [
+      "U9za_updCsw:711"
+    ],
+    "source_video_titles": [
+      "Ep 10: Streaming (Like ChatGPT) | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "U9za_updCsw:711",
+        "excerpt": "When your end user is a human, for example, if you are designing a chatbot, then you should use streaming because a human is reading it. Who reads the response of the chatbot? A human will read it. But suppose you have a code user. For example, if your LLM is generating a JSON file and it is going to another code, don't use streaming in this. Why don't you use streaming in this"
+      }
+    ]
+  },
+  {
+    "id": "RAG-023",
+    "question": "What is the purpose of the candidate portfolio AI chatbot proposed in the course challenge?",
+    "reference": "Instead of sending only a resume or portfolio link, a candidate shares a link to a chatbot that knows the candidate’s technical and professional background. An HR person can ask about projects, CGPA or whether the candidate matches a job description, and the chatbot should answer honestly.",
+    "relevant_video_ids": [
+      "8eACtzJnAoU"
+    ],
+    "relevant_chunk_ids": [
+      "8eACtzJnAoU:44",
+      "8eACtzJnAoU:88"
+    ],
+    "source_video_titles": [
+      "Ep 11: You Have All The Tools Now | Here's Your Challenge | AI Enginner Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "8eACtzJnAoU:44",
+        "excerpt": "Most of the people don't even open a resume. So what some kids do is send their portfolio. Portfolio is a website. If someone clicks on it, then the portfolio opens. There is a project of the child, there is a CGP, that is, there is a huge website. So portfolio works better than resume. If someone sends us a portfolio or a link, then whether we want to do it or not, no matter h"
+      },
+      {
+        "chunk_id": "8eACtzJnAoU:88",
+        "excerpt": "Whenever you tell someone that we are interested in this job, please do something for us. You will not send your resume, you will not send your portfolio. You will send the link of this AI chat bot to that person. What will happen to him? As soon as that person clicks on it, then a page like ChatGPT will open. It will be written there that that AI must know everything about you"
+      }
+    ]
+  },
+  {
+    "id": "RAG-024",
+    "question": "What information does the speaker ask candidates to provide so the portfolio chatbot can answer questions about them?",
+    "reference": "The candidate should provide detailed information such as skills, achievements, college journey and professional experience. The speaker says this information can be supplied in a text, PDF or Word file, and more detail helps the AI answer better.",
+    "relevant_video_ids": [
+      "8eACtzJnAoU"
+    ],
+    "relevant_chunk_ids": [
+      "8eACtzJnAoU:136",
+      "8eACtzJnAoU:174"
+    ],
+    "source_video_titles": [
+      "Ep 11: You Have All The Tools Now | Here's Your Challenge | AI Enginner Series"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "8eACtzJnAoU:136",
+        "excerpt": "We have never heard that a child has done something like this. But if you do this, then think about how unique the project is and how unique it is. If you are sending an HR that sir, talk to my AI, then he has to do the effort, whether he has to do it or not, whether the job opening has been closed. He will definitely go and see. He will think that this child has done something"
+      },
+      {
+        "chunk_id": "8eACtzJnAoU:174",
+        "excerpt": "What do you want to tell your AI apart from your resume? Tell it all in detail. Either tell it in a text file, in a PDF file, in a word file. Tell it as you want. I mean, what are your skills, achievements, college journey, this journey, professional experience. I mean, tell AI as much detail as possible. Because the more detail you tell, the better it will be able to answer. A"
+      }
+    ]
+  },
+  {
+    "id": "RAG-025",
+    "question": "Why does the speaker recommend keeping frontend and backend folders separate?",
+    "reference": "The frontend is the website or interface the user sees, while the backend contains the main code that runs the application. The speaker recommends separating them because they have different responsibilities.",
+    "relevant_video_ids": [
+      "l-WFxXyM66s"
+    ],
+    "relevant_chunk_ids": [
+      "l-WFxXyM66s:599"
+    ],
+    "source_video_titles": [
+      "Ep 11: Personal Portfolio AI (Mini Project) | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "l-WFxXyM66s:599",
+        "excerpt": "As a rule, you should keep different files in backend as well. But we don't want to confuse you that much. But as a general rule, as a good practice, you should always keep the backend and frontend folders separately. Because the frontend work is different. Frontend is the website that you see. Backend is your main code that runs. Always keep these two separately. So first of a"
+      }
+    ]
+  },
+  {
+    "id": "RAG-026",
+    "question": "Why does the resume-processing backend extract text from a PDF before sending the resume to the LLM?",
+    "reference": "The PDF parser reads the resume and extracts its text. The lesson explains that the LLM is given the extracted text rather than being expected to read the PDF file directly.",
+    "relevant_video_ids": [
+      "l-WFxXyM66s"
+    ],
+    "relevant_chunk_ids": [
+      "l-WFxXyM66s:989"
+    ],
+    "source_video_titles": [
+      "Ep 11: Personal Portfolio AI (Mini Project) | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "l-WFxXyM66s:989",
+        "excerpt": "We will show you that in the next part. Let's go. Now let's read our resume. Let's write the pdf parser function here and see if it works or not. What happens? What changes? So first of all, you have to import some more things. What you wrote in your resume will not work with fast API. Import path and import pypdf. Why? Because my resume is here. Now put your resume in the back"
+      }
+    ]
+  },
+  {
+    "id": "RAG-027",
+    "question": "Describe the basic RAG flow explained in the lesson.",
+    "reference": "A user asks a question, a retrieval component searches the knowledge base for relevant information, that information is supplied to the LLM as context, and the LLM generates an answer using that context.",
+    "relevant_video_ids": [
+      "dU5Nz-sMTdk"
+    ],
+    "relevant_chunk_ids": [
+      "dU5Nz-sMTdk:732",
+      "dU5Nz-sMTdk:762"
+    ],
+    "source_video_titles": [
+      "12. What is RAG | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "dU5Nz-sMTdk:732",
+        "excerpt": "In simple words, this was the first iteration of RAB. This doesn't happen in today's date. But this was the first iteration of RAB because what are you doing in this? First of all, you are making a knowledge base in this. Now that knowledge base can be anything. It can be PDF, it can be JSON file, it can be dictionary, it can be anything. After that, when the user asks a questi"
+      },
+      {
+        "chunk_id": "dU5Nz-sMTdk:762",
+        "excerpt": "It retrieves relevant information. What does it do? Relevant information. Because in knowledge base, there is a lot of information written. What is relevant information? Which chapter is relevant to the question? Then it will say that there is only one chapter in cricket and that is relevant. Okay. Where does this relevant information go? It goes to LLM as a context. This is ca"
+      }
+    ]
+  },
+  {
+    "id": "RAG-028",
+    "question": "What should the RAG assistant do when the knowledge base does not contain relevant information?",
+    "reference": "The lesson shows the system returning none when there is no matching information and instructing the LLM to answer only from the supplied context rather than hallucinating an answer from outside knowledge.",
+    "relevant_video_ids": [
+      "dU5Nz-sMTdk"
+    ],
+    "relevant_chunk_ids": [
+      "dU5Nz-sMTdk:1328",
+      "dU5Nz-sMTdk:1387"
+    ],
+    "source_video_titles": [
+      "12. What is RAG | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "dU5Nz-sMTdk:1328",
+        "excerpt": "I don't have anything else in my knowledge base. So, don't do anything. Give none. Now, how is it used? How can it be used? Look. Now, look. Now, you have come to your LLM. Same thing is happening. You are asking your question from this only in Ask LLM. First of all, it will find its context. How will it find its context? How will it find its context? By passing information in"
+      },
+      {
+        "chunk_id": "dU5Nz-sMTdk:1387",
+        "excerpt": "Now what will we give in this? We will give context. How will we give context? We will give context variable. See this. What happened? Three things happened in this. Retrieval. Retrieved. Augmented generation. Now LLM will answer you according to this context. Even if LLM knows something from public information, you will not get its answer. Because what have we written? Answer"
+      }
+    ]
+  },
+  {
+    "id": "RAG-029",
+    "question": "In the embedding lesson, what does a cosine-similarity score indicate about two embedding vectors?",
+    "reference": "The speaker uses a score of 1 to mean very similar, 0.5 to mean somewhat similar, and a negative example such as -0.5 to mean not similar. The score is used to compare the vectors representing the texts.",
+    "relevant_video_ids": [
+      "fqf4pdGCev0"
+    ],
+    "relevant_chunk_ids": [
+      "fqf4pdGCev0:832"
+    ],
+    "source_video_titles": [
+      "Ep 13. Embeddings Without MATH | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "fqf4pdGCev0:832",
+        "excerpt": "both of them are converted into vectors. And what do we get out of them? Cosine difference, which we just activated. Cosine difference. Now, the cosine difference, if your score is 1, then it means very similar. What does it mean? Very similar. Let's say 0.5 is the score. It means a little similar. It is similar to cake and apple. Suppose the score is minus 0.5. This means that"
+      }
+    ]
+  },
+  {
+    "id": "RAG-030",
+    "question": "What vector dimension does the speaker mention for the Sentence Transformer example?",
+    "reference": "The speaker mentions a vector length of 384 for the Sentence Transformer example. This is presented as the size of the generated sentence vector in that example.",
+    "relevant_video_ids": [
+      "fqf4pdGCev0"
+    ],
+    "relevant_chunk_ids": [
+      "fqf4pdGCev0:1033"
+    ],
+    "source_video_titles": [
+      "Ep 13. Embeddings Without MATH | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "fqf4pdGCev0:1033",
+        "excerpt": "Now in sentence transformer also there is a model like in grok there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also there is a model of embedding also What does 384 mean? The length of the vector of your sentence will be 384. Why 384? Because we can't make i"
+      }
+    ]
+  },
+  {
+    "id": "RAG-031",
+    "question": "How does the first RAG implementation rank document chunks for a query?",
+    "reference": "It creates an embedding for the query, compares that query embedding with each document embedding using cosine similarity, sorts the resulting scores and selects the highest-scoring documents.",
+    "relevant_video_ids": [
+      "cCAu3dFtoQ8"
+    ],
+    "relevant_chunk_ids": [
+      "cCAu3dFtoQ8:402",
+      "cCAu3dFtoQ8:431"
+    ],
+    "source_video_titles": [
+      "Ep 14 | Build Your First RAG SYSTEM! | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "cCAu3dFtoQ8:402",
+        "excerpt": "Q embedding. What will we pass? Q embedding. Okay. What is the work of this? Match everyone from everywhere and return the highest score. We do one thing that we make a list named scores. What do we make? We make a list named scores. After that, we will see what we will do. For, for, I in, for I and, document, document in, document embeddings. Yes. Look at this. What is happeni"
+      },
+      {
+        "chunk_id": "cCAu3dFtoQ8:431",
+        "excerpt": "Look at this. What is happening here? For i and document embedding in, document embedding. It has all the arrays. They are going one by one to every array. Now, what is your first task? Your first task is to get the score. What is your first task? To get the score. How will you get the score? With cosine similarity. What is the name of this function? Cosine similarity. Yes. Wha"
+      }
+    ]
+  },
+  {
+    "id": "RAG-032",
+    "question": "Why can embedding-based retrieval match a query about vacation with text that says paid leave?",
+    "reference": "The lesson explains that the exact word “vacation” may not appear in the knowledge base, while “paid leave” expresses a related meaning. Embeddings allow the system to compare semantic representations instead of relying only on exact keyword matches.",
+    "relevant_video_ids": [
+      "cCAu3dFtoQ8"
+    ],
+    "relevant_chunk_ids": [
+      "cCAu3dFtoQ8:297",
+      "cCAu3dFtoQ8:325"
+    ],
+    "source_video_titles": [
+      "Ep 14 | Build Your First RAG SYSTEM! | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "cCAu3dFtoQ8:297",
+        "excerpt": "24 vacations. But, is vacation as a keyword in your knowledge base? No, it is not. So, if we would have run this RAC program, would it have worked? No, it wouldn't have. Because vacation is not written anywhere in your knowledge base. It is written in a little mold that paid leave. Paid leave is vacation only, right? So, you and I are understanding that it is 24 days. How will"
+      },
+      {
+        "chunk_id": "cCAu3dFtoQ8:325",
+        "excerpt": "First of all, we will make an embedding of our query. How will we make an embedding of query? It is simple. How will we make an embedding of query? It has become simple. Let's make an embedding of query and show you. Let's make an actual query embedding. Q embedding. Q embedding is equal to model.encode query. Now an array of your query has also been made. What is its name? Q e"
+      }
+    ]
+  },
+  {
+    "id": "RAG-033",
+    "question": "What three components does the lesson say are stored in a Qdrant point?",
+    "reference": "A point contains an ID, a vector and a payload. The vector is used for similarity search, while the payload stores the original data associated with that vector.",
+    "relevant_video_ids": [
+      "7bxSYeNSWmQ"
+    ],
+    "relevant_chunk_ids": [
+      "7bxSYeNSWmQ:558",
+      "7bxSYeNSWmQ:584"
+    ],
+    "source_video_titles": [
+      "15 | Quadrant Vector Database | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "7bxSYeNSWmQ:558",
+        "excerpt": "What is payload? The actual data of the vector. The data from which the vector is made is the actual data. So suppose this vector is made of some kind of 1, 0, 1, minus 2, minus 3, minus 1, just to tell you that this is its vector. But this vector is made of some data, right? Of some string or of some line. What was that line? Suppose that line was that Pratyush is a good teach"
+      },
+      {
+        "chunk_id": "7bxSYeNSWmQ:584",
+        "excerpt": "Pratyush is a good teacher. This was the actual line from which this vector was made. So what is a row in a collection? A point. There are three things in a point. First of all, the ID of that point. After that, the vector of that point. What vector do you have to store? On which there will be cosine similarity and on which there will be all kinds of things. And the actual payl"
+      }
+    ]
+  },
+  {
+    "id": "RAG-034",
+    "question": "What happens when the retrieval function sends a query vector to Qdrant and asks for the top results?",
+    "reference": "Qdrant compares the query vector with vectors in the collection using cosine similarity, selects the top results and returns their payloads. Those retrieved text lines are then passed to the LLM as context.",
+    "relevant_video_ids": [
+      "7bxSYeNSWmQ"
+    ],
+    "relevant_chunk_ids": [
+      "7bxSYeNSWmQ:868"
+    ],
+    "source_video_titles": [
+      "15 | Quadrant Vector Database | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "7bxSYeNSWmQ:868",
+        "excerpt": "We made our knowledge txt file. After that, we used embedding model and converted everything to array. After that, we uploaded everything to quadrant. How is quadrant storing them? Point wise. What happens in point? There is ID, vector and payload. It is a very good thing. We wrote a simple retrieve function. What happened in that? We sent our query vector to quadrant. What did"
+      }
+    ]
+  },
+  {
+    "id": "RAG-035",
+    "question": "In the HR-policy example, how can a filter select only current vacation-policy records?",
+    "reference": "The filter can require the category to be vacation and the is_active field to be true. This selects records in the requested category while excluding policy entries that have been marked inactive.",
+    "relevant_video_ids": [
+      "ZCNayichcKE"
+    ],
+    "relevant_chunk_ids": [
+      "ZCNayichcKE:1091",
+      "ZCNayichcKE:1262"
+    ],
+    "source_video_titles": [
+      "Multi-Tenant RAG with Qdrant | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ZCNayichcKE:1091",
+        "excerpt": "working policy, posh policy, there are all types of HR policies. So, let's assume that you have added a category field to this. HR has added their own category field. And it is written in the category that this is vacation. This category is vacation. Yes. Category is vacation. Okay. And it has added one more category. Is active. Is active. It is possible that some policy gets d"
+      },
+      {
+        "chunk_id": "ZCNayichcKE:1262",
+        "excerpt": "If you have this field named category in which it is written that which category's knowledge is this? When you have the facility of this category, then why are you not using this category? Why do you check the whole vector every time that we will check the whole 1 crore? No, right? So, you have to use this category. Assume that you have to use it in such a way that listen to on"
+      }
+    ]
+  },
+  {
+    "id": "RAG-036",
+    "question": "What do must, must_not and should mean in the filter example?",
+    "reference": "The must conditions all have to match, must_not excludes records that match the specified condition, and should allows a record when at least one of the listed conditions matches.",
+    "relevant_video_ids": [
+      "ZCNayichcKE"
+    ],
+    "relevant_chunk_ids": [
+      "ZCNayichcKE:2049"
+    ],
+    "source_video_titles": [
+      "Multi-Tenant RAG with Qdrant | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ZCNayichcKE:2049",
+        "excerpt": "value is equal to reimbursement means whatever points have category reimbursement you have to include those points in this filter if someone has to make one more then what will he write? he will write one more field condition in key give is active and in match value say value is equal to what is the value in is active? true so what will happen in must? listen its category shoul"
+      }
+    ]
+  },
+  {
+    "id": "RAG-037",
+    "question": "What is chunking, and what does fixed-size chunking do?",
+    "reference": "Chunking divides a knowledge base or document into smaller pieces so that each piece can be represented and retrieved. Fixed-size chunking creates pieces using a chosen size, such as a set number of words.",
+    "relevant_video_ids": [
+      "bm_0jH5ve8U"
+    ],
+    "relevant_chunk_ids": [
+      "bm_0jH5ve8U:253"
+    ],
+    "source_video_titles": [
+      "Chunking Strategies for RAG | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "bm_0jH5ve8U:253",
+        "excerpt": "How do you break it so that every part has its own array? This is called chunking. What does chunk mean? It is a piece. Chunk of land means a piece. A piece of land is called a chunk. What does chunk mean in rag? You have a knowledge base. How will you break it into pieces so that an array of every piece can be made? This is called chunking. And there are some ways of this whic"
+      }
+    ]
+  },
+  {
+    "id": "RAG-038",
+    "question": "How does recursive chunking use separators and overlap?",
+    "reference": "Recursive chunking tries a hierarchy of separators, such as paragraphs, full stops or commas, when splitting text. Overlap repeats some text from the end of one chunk at the beginning of the next so that context is less likely to be lost at a boundary.",
+    "relevant_video_ids": [
+      "bm_0jH5ve8U"
+    ],
+    "relevant_chunk_ids": [
+      "bm_0jH5ve8U:1085",
+      "bm_0jH5ve8U:1169",
+      "bm_0jH5ve8U:1593"
+    ],
+    "source_video_titles": [
+      "Chunking Strategies for RAG | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "bm_0jH5ve8U:1085",
+        "excerpt": "You might be thinking that there is no sense in this too. I am just explaining you how work is done. So what does recursive do? It finds separators. First of all, find a good, basic separator, def. If work is being done, that's a good thing. If work is not being done, find another separator. If work is not being done, find another separator. Keep doing this work, keep doing thi"
+      },
+      {
+        "chunk_id": "bm_0jH5ve8U:1169",
+        "excerpt": "The crime was John. What is this? This is an overlap. See this. This is an overlap. This is an overlap of three words. What will be the next chunk? The next chunk will take three words of this and will put it in C3. It will put it in C3. Crime was John. After this, some other sentence. What happens with overlap? All these things get solved with overlap. So this is called overla"
+      },
+      {
+        "chunk_id": "bm_0jH5ve8U:1593",
+        "excerpt": "will cut it from the middle. If a paragraph is of 20 lines, it's a very good thing. If it's of 80 lines, it's a very good thing. So, what will it do? If your paragraph is bigger than 100 lines, it will cut it from the middle without thinking. So, these days, chunk size has come. When the paragraph started, it was not chunk size. Paragraph means paragraph wise. But, now if you g"
+      }
+    ]
+  },
+  {
+    "id": "RAG-039",
+    "question": "What does context precision measure in the RAG evaluation lesson?",
+    "reference": "Context precision measures how much of the retrieved context is relevant to the question: the relevant retrieved items compared with all items retrieved.",
+    "relevant_video_ids": [
+      "KhHr4Y6v2TE"
+    ],
+    "relevant_chunk_ids": [
+      "KhHr4Y6v2TE:769"
+    ],
+    "source_video_titles": [
+      "RAG Evaluation | The Most Imp AI Interview Question"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "KhHr4Y6v2TE:769",
+        "excerpt": "How relevant are you from these 3 lines? 2. How relevant are you? 2. How much will be your precision? Your precision will be 66% precision. Why? Because how many context lines did you get in total? 3 context lines. How relevant were you from that question? Only 2. How much was the precision? 2 by 3. 66% precision. So precision means that how much is the total and how much is th"
+      }
+    ]
+  },
+  {
+    "id": "RAG-040",
+    "question": "How does context recall differ from context precision?",
+    "reference": "Context recall measures whether the retriever found the relevant information that was available and needed, including whether any relevant items were missed. Context precision measures the proportion of retrieved items that are relevant.",
+    "relevant_video_ids": [
+      "KhHr4Y6v2TE"
+    ],
+    "relevant_chunk_ids": [
+      "KhHr4Y6v2TE:1071"
+    ],
+    "source_video_titles": [
+      "RAG Evaluation | The Most Imp AI Interview Question"
+    ],
+    "question_type": "comparison",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "KhHr4Y6v2TE:1071",
+        "excerpt": "And how many relevant lines came from the quadrant? One relevant line. So 1 by 1 means recall is 100%. But what is precision? How much did the quadrant send in total? Two lines. How many were relevant from that? Only one was relevant. This 50,000 one was not needed. How much was the precision? 50%. So precision 50%, recall 100%. So you can see that both measure two things. Prec"
+      }
+    ]
+  },
+  {
+    "id": "RAG-041",
+    "question": "Which three checks does the lesson name for evaluating the generated LLM answer after retrieval?",
+    "reference": "The lesson names faithfulness, relevancy and correctness as checks of the generated answer. It explains faithfulness using an example where the LLM should repeat the information in the supplied context instead of changing a stated value.",
+    "relevant_video_ids": [
+      "KhHr4Y6v2TE"
+    ],
+    "relevant_chunk_ids": [
+      "KhHr4Y6v2TE:1152",
+      "KhHr4Y6v2TE:1252"
+    ],
+    "source_video_titles": [
+      "RAG Evaluation | The Most Imp AI Interview Question"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "KhHr4Y6v2TE:1152",
+        "excerpt": "I will explain it to you. Now the next stage is that if your context is correct, your precision is good, your recall is good, then also the answer is wrong. Then who can have a problem? Your LLM can have a problem. How do you recognize the problem of LLM? There are three types of tests in this. The first is faithfulness. I will explain everything, I will tell you. The first is"
+      },
+      {
+        "chunk_id": "KhHr4Y6v2TE:1252",
+        "excerpt": "the knowledge that we have given you. Don't give us a general answer that what happens in Google. What happens in Google, we don't have any benefit from this. So what is faithfulness? Suppose you got this context that 12 days of paid leave is there. What was your question? It was simple. How many days of leave do you get? Suppose your LLM tells you in the answer that 10 days of"
+      }
+    ]
+  },
+  {
+    "id": "RAG-042",
+    "question": "What makes an LLM-based application an AI agent in the lesson?",
+    "reference": "The lesson describes an AI agent as an LLM that has access to tools, such as Python functions, calculator functions, web search or company APIs, and can use those tools to carry out tasks.",
+    "relevant_video_ids": [
+      "RNj0AY4VueA"
+    ],
+    "relevant_chunk_ids": [
+      "RNj0AY4VueA:583"
+    ],
+    "source_video_titles": [
+      "Our First AI Agent | AI Engineer Course"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "RNj0AY4VueA:583",
+        "excerpt": "So now you have understood what is an AI agent. What is an AI agent? You are using an LLM of Grok. You give Grok access to some tools. That tool can be anything. That tool can be a Python function. That tool can be a C++ function. That tool can be the API access of any company. Anything can happen. But once you give the LLM access to the tools, then the next problem arises that"
+      }
+    ]
+  },
+  {
+    "id": "RAG-043",
+    "question": "What information should be provided when defining a tool for an LLM agent?",
+    "reference": "The tool definition should specify its type, name, description or purpose, parameters, and the inputs and outputs it uses. This helps the LLM understand what the tool does and when and how to call it.",
+    "relevant_video_ids": [
+      "RNj0AY4VueA"
+    ],
+    "relevant_chunk_ids": [
+      "RNj0AY4VueA:1069"
+    ],
+    "source_video_titles": [
+      "Our First AI Agent | AI Engineer Course"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "RNj0AY4VueA:1069",
+        "excerpt": "First of all, write your tool, write your function. Okay, put it in the available tools. Put two tools in the available tools. Now, for each tool, you have to tell some things. First of all, its type is Python function. Name, web search. Description means its purpose or when to use this tool. So, we have to use in for such and such work. Okay. After that, what is its parameter?"
+      }
+    ]
+  },
+  {
+    "id": "RAG-044",
+    "question": "What three building blocks does the lesson identify in LangGraph?",
+    "reference": "The lesson identifies state, nodes and edges. State is the shared information or board, nodes perform work, and edges connect nodes and determine what happens next in the flow.",
+    "relevant_video_ids": [
+      "VlvVpDZuykA"
+    ],
+    "relevant_chunk_ids": [
+      "VlvVpDZuykA:643",
+      "VlvVpDZuykA:809"
+    ],
+    "source_video_titles": [
+      "The Easiest Video On LangGraph"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "VlvVpDZuykA:643",
+        "excerpt": "Now you will say that how does a land graph solve this? You said that it will be such a complex system that after this, this, this, this, how will we handle that much? What is the option from which tool? How will we handle that? So see, land graph gives it a structured way. It provides you with a structured way. What to do? To make an agentic system. There are three things in t"
+      },
+      {
+        "chunk_id": "VlvVpDZuykA:809",
+        "excerpt": "What does state mean? It is a shared whiteboard. A shared update of everyone. Here you can see the current status of the system. What does nodes mean? Nodes means every tool that is working. Suppose you have 20 tools. T1, T2, T3, T4. You have LLM too. So everything is a node. Like what happens in a graph? Vertex. What happens in a graph? Vertex. Everything is a node. Tool 1 cal"
+      }
+    ]
+  },
+  {
+    "id": "RAG-045",
+    "question": "What does state represent in the LangGraph shared-whiteboard analogy?",
+    "reference": "State is the shared whiteboard containing the current information or status of the system, which the different nodes can read and update as the workflow runs.",
+    "relevant_video_ids": [
+      "VlvVpDZuykA"
+    ],
+    "relevant_chunk_ids": [
+      "VlvVpDZuykA:809"
+    ],
+    "source_video_titles": [
+      "The Easiest Video On LangGraph"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "VlvVpDZuykA:809",
+        "excerpt": "What does state mean? It is a shared whiteboard. A shared update of everyone. Here you can see the current status of the system. What does nodes mean? Nodes means every tool that is working. Suppose you have 20 tools. T1, T2, T3, T4. You have LLM too. So everything is a node. Like what happens in a graph? Vertex. What happens in a graph? Vertex. Everything is a node. Tool 1 cal"
+      }
+    ]
+  },
+  {
+    "id": "RAG-046",
+    "question": "What is a conditional edge in the LangGraph implementation example?",
+    "reference": "A conditional edge chooses the next node based on the result or current state. In the example, successful backend work routes to the frontend step, while a backend failure routes to another helper or subject-matter expert.",
+    "relevant_video_ids": [
+      "ZvYU7OlLAAE"
+    ],
+    "relevant_chunk_ids": [
+      "ZvYU7OlLAAE:647"
+    ],
+    "source_video_titles": [
+      "LangGraph Implementation | AI Engineer Course"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ZvYU7OlLAAE:647",
+        "excerpt": "If the back-end is successfully created, then the next call will be of the front-end. But if the back-end is not successfully created, if there is an error or failure in it, then another person will be called. For example, a subject matter expert or Claude will be called. So if the back-end is successfully created, The next person will be front-end. But if the back-end is not m"
+      }
+    ]
+  },
+  {
+    "id": "RAG-047",
+    "question": "Why does the example’s finish function not change the shared board state?",
+    "reference": "The function only reads the existing value and prints or returns a decision; it does not write a new value to the shared board. Therefore, the state remains unchanged by that function.",
+    "relevant_video_ids": [
+      "ZvYU7OlLAAE"
+    ],
+    "relevant_chunk_ids": [
+      "ZvYU7OlLAAE:1050"
+    ],
+    "source_video_titles": [
+      "LangGraph Implementation | AI Engineer Course"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "ZvYU7OlLAAE:1050",
+        "excerpt": "Do the same thing. Don't update anything. You haven't updated anything. Okay. No problem. Number. And what will happen to this? Board number. Board number. So, is finish updating anything from board? No. It is reading. It is printing. What will happen after this? After this line? Nothing will happen. Nothing will change on board. Because it didn't do anything. It took double th"
+      }
+    ]
+  },
+  {
+    "id": "RAG-048",
+    "question": "What information does the restaurant agent store in its menu?",
+    "reference": "The menu stores each dish, its price and the available quantity. The take-order function uses the requested dish and quantity to check whether the order can be fulfilled.",
+    "relevant_video_ids": [
+      "Z3TGVruFSVI"
+    ],
+    "relevant_chunk_ids": [
+      "Z3TGVruFSVI:567",
+      "Z3TGVruFSVI:613"
+    ],
+    "source_video_titles": [
+      "Week 4 Mini Project langgraph | Design Your Restaurant AI Agent"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Z3TGVruFSVI:567",
+        "excerpt": "You will have a menu in this program. What will be written in the menu? Its dish, its price and available quantity. For example, in your menu it can be written that I have paneer butter masala. What is its price? Its price is Rs. 300. And how many plates are I left with? Let's assume that I have 10 plates left. According to that, I have a burger. How much is it worth? Rs. 450."
+      },
+      {
+        "chunk_id": "Z3TGVruFSVI:613",
+        "excerpt": "and will pass its quantity. For example, if someone is saying that we want Paneer Butter Masala, 20 plates. So what will LLM pass in the take order? Paneer Butter Masala as a dish and quantity 20 plates. Your take order will look at the menu and if that item is not in the menu, means if that item is not in the menu or that item is there and its quantity is less. For example, if"
+      }
+    ]
+  },
+  {
+    "id": "RAG-049",
+    "question": "What are the two reasons a restaurant order can fail, and how should the agent respond?",
+    "reference": "An order can fail because the requested dish is not on the menu or because the available quantity is lower than the requested quantity. The agent should ask the customer to choose another dish in the first case, or explain the available quantity and ask whether the customer wants that amount in the second case.",
+    "relevant_video_ids": [
+      "Z3TGVruFSVI"
+    ],
+    "relevant_chunk_ids": [
+      "Z3TGVruFSVI:613",
+      "Z3TGVruFSVI:655"
+    ],
+    "source_video_titles": [
+      "Week 4 Mini Project langgraph | Design Your Restaurant AI Agent"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Z3TGVruFSVI:613",
+        "excerpt": "and will pass its quantity. For example, if someone is saying that we want Paneer Butter Masala, 20 plates. So what will LLM pass in the take order? Paneer Butter Masala as a dish and quantity 20 plates. Your take order will look at the menu and if that item is not in the menu, means if that item is not in the menu or that item is there and its quantity is less. For example, if"
+      },
+      {
+        "chunk_id": "Z3TGVruFSVI:655",
+        "excerpt": "Now according to the failure of the take order, there can be two failures in the take order. Either that dish is not available, someone is saying that we want an elephant sandwich, it is not available. What is the second failure? The dish you are asking for, I don't have that much plate. LLM will have to understand this failure and LLM will have to give this response to your hu"
+      }
+    ]
+  },
+  {
+    "id": "RAG-050",
+    "question": "What happens in the restaurant workflow after the cook successfully prepares an order?",
+    "reference": "The order status is updated to ready or cooked, and the serve step is called next to deliver the prepared dish to the customer.",
+    "relevant_video_ids": [
+      "lv_jSHwnDeI"
+    ],
+    "relevant_chunk_ids": [
+      "lv_jSHwnDeI:361"
+    ],
+    "source_video_titles": [
+      "Build Your First LangGraph Agent | AI Engineer Series Mini Project"
+    ],
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "lv_jSHwnDeI:361",
+        "excerpt": "There can be two cases. Either it gets cooked successfully, if it gets cooked successfully, or due to the mistake of the cook, due to the mistake of the cook, the oil is over, the masala is over, that cook fails. Meaning, the chicken burger was available, it went to the cook, now the cook made a mistake, the pan fell, anything happened, the kitchen caught fire, anything can hap"
+      }
+    ]
+  },
+  {
+    "id": "RAG-051",
+    "question": "How does the workflow represent a partially available order?",
+    "reference": "The state records a partial status and the amount that is actually available. The LLM can then tell the customer that the requested quantity is not fully available and ask whether the customer wants the smaller available amount.",
+    "relevant_video_ids": [
+      "lv_jSHwnDeI"
+    ],
+    "relevant_chunk_ids": [
+      "lv_jSHwnDeI:763"
+    ],
+    "source_video_titles": [
+      "Build Your First LangGraph Agent | AI Engineer Series Mini Project"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "lv_jSHwnDeI:763",
+        "excerpt": "It will not change the dish and quantity. Instead of available, it will write that I have 5 pieces. What will be the benefit of this? When the response will come from there, then LLM can directly read this state and talk to the user that the dish you asked for is there. The quantity you asked for is there. But it is partially available. You were asking for 10 pieces. I have 5 p"
+      }
+    ]
+  },
+  {
+    "id": "RAG-052",
+    "question": "What is a multi-agent system according to the speaker?",
+    "reference": "It is a system with multiple LLM-based agents, where different agents have their own sets of tools or responsibilities instead of one LLM having access to every tool.",
+    "relevant_video_ids": [
+      "F-Rz0EpBsfc"
+    ],
+    "relevant_chunk_ids": [
+      "F-Rz0EpBsfc:25",
+      "F-Rz0EpBsfc:508"
+    ],
+    "source_video_titles": [
+      "Intro To Multi-Agent Systems | AI Engineer in 8 Weeks Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "F-Rz0EpBsfc:25",
+        "excerpt": "This is going to be the 5th week. Our topic for today is Multi-agent system. What is multi-agent? You must have heard somewhere that we have made a system in which multiple AI agents were doing this. So today we will tell you an introductory lecture about this. What is it? What is it? Why is it? How is it? How much is it? We will tell you everything. So see, what is the direct"
+      },
+      {
+        "chunk_id": "F-Rz0EpBsfc:508",
+        "excerpt": "And there is one principal LLM who manages all of them. He doesn't do any work himself. Director LLM doesn't have access to any tool. He doesn't do web search himself. If he wants to do web search, then he calls LLM 1. If he wants to make a graph, then he calls LLM 2. If he wants to send an email, then he calls LLM 3. What is this type of system called? Multi-agent system. Why"
+      }
+    ]
+  },
+  {
+    "id": "RAG-053",
+    "question": "In the director-and-helper example, what does the principal or manager LLM do?",
+    "reference": "The principal LLM coordinates the work but does not perform the tool tasks itself. It delegates web search, graph creation or email work to helper LLMs that have the corresponding tools.",
+    "relevant_video_ids": [
+      "F-Rz0EpBsfc"
+    ],
+    "relevant_chunk_ids": [
+      "F-Rz0EpBsfc:508"
+    ],
+    "source_video_titles": [
+      "Intro To Multi-Agent Systems | AI Engineer in 8 Weeks Series"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "F-Rz0EpBsfc:508",
+        "excerpt": "And there is one principal LLM who manages all of them. He doesn't do any work himself. Director LLM doesn't have access to any tool. He doesn't do web search himself. If he wants to do web search, then he calls LLM 1. If he wants to make a graph, then he calls LLM 2. If he wants to send an email, then he calls LLM 3. What is this type of system called? Multi-agent system. Why"
+      }
+    ]
+  },
+  {
+    "id": "RAG-054",
+    "question": "Why might a multi-agent system use different LLM models for different helper tasks?",
+    "reference": "Different tasks need different capabilities. The lesson uses research as an example of a task needing stronger reasoning, while writing an email can use a less expensive or lighter model.",
+    "relevant_video_ids": [
+      "Uf71it2BKgQ"
+    ],
+    "relevant_chunk_ids": [
+      "Uf71it2BKgQ:586"
+    ],
+    "source_video_titles": [
+      "Build Multi-Agent Ai system From Scratch | Ai Engineer Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Uf71it2BKgQ:586",
+        "excerpt": "Why do we need to use different models? We can read. For example, there are two tasks in this. Search and Math. These are both simple tasks. But, suppose in two tasks, one task requires high reasoning. One task requires you to research it. For example, you are making a research system. So, one LLM task requires you to do research. What do you do? Do research. And one LLM task r"
+      }
+    ]
+  },
+  {
+    "id": "RAG-055",
+    "question": "Why should an agent workflow have a maximum-attempt limit?",
+    "reference": "A maximum-attempt limit prevents an agent from repeatedly calling tools forever or continuing an impossible task indefinitely. The system can stop after the allowed attempts rather than running in an uncontrolled loop.",
+    "relevant_video_ids": [
+      "Uf71it2BKgQ"
+    ],
+    "relevant_chunk_ids": [
+      "Uf71it2BKgQ:1058"
+    ],
+    "source_video_titles": [
+      "Build Multi-Agent Ai system From Scratch | Ai Engineer Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "Uf71it2BKgQ:1058",
+        "excerpt": "Sometimes you have to stop if you don't give max attempt. Keep doing tool call and if you give any impossible or infinite work then it will keep running. So sometimes you have to stop that it is not working. Is it a good thing? Okay. Then we will convert this to a multi agent system without langraph. We will not use langraph in this because now let's see how it is made. It can"
+      }
+    ]
+  },
+  {
+    "id": "RAG-056",
+    "question": "What does trajectory evaluation check in an AI agent?",
+    "reference": "Trajectory evaluation checks the path the agent takes to reach an answer, including whether it chose appropriate actions and tools or repeated calls and became stuck in an unproductive loop.",
+    "relevant_video_ids": [
+      "teKavsgzpyo"
+    ],
+    "relevant_chunk_ids": [
+      "teKavsgzpyo:736",
+      "teKavsgzpyo:692"
+    ],
+    "source_video_titles": [
+      "Enough For Any AI Agent Evaluation Interview | AI Engineer Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "teKavsgzpyo:736",
+        "excerpt": "the path that LLM is using to get the answer. Is that path correct? It could also happen that LLM gets stuck in an infinite loop. Meaning, call the city and call the city again. What happened while doing this? You got 5 failure attempts and you didn't get the answer. Whose problem is this? This is the problem of trajectory. This is the problem of trajectory. LLM is not able to"
+      },
+      {
+        "chunk_id": "teKavsgzpyo:692",
+        "excerpt": "Now you have used the hotel tool. This is also wrong. When you had already run the city once, then why are you doing that again and again? What are we saying? When you had run the city tool once, you had got 3000, then run the hotel tool directly. Why did you run these two? You have to find out all this in this level 1. Under what does all this come? Trajectory. How are you get"
+      }
+    ]
+  },
+  {
+    "id": "RAG-057",
+    "question": "What information does the lesson say should be included in a golden dataset for agent evaluation?",
+    "reference": "The golden dataset should define the expected tools, the expected arguments for those tool calls and the success check that determines whether the task was completed correctly.",
+    "relevant_video_ids": [
+      "teKavsgzpyo"
+    ],
+    "relevant_chunk_ids": [
+      "teKavsgzpyo:1444"
+    ],
+    "source_video_titles": [
+      "Enough For Any AI Agent Evaluation Interview | AI Engineer Series"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "teKavsgzpyo:1444",
+        "excerpt": "To solve expected tools, what are expected tools according to me? Expected argument, what should be the call in that tool? And success check means no work has been done. What do we call this? Golden data set. So this video covers the evaluation of AI agent. In the next video, we will show you its readymade tools. You can also write by yourself. We will show you readymade tools"
+      }
+    ]
+  },
+  {
+    "id": "RAG-058",
+    "question": "What two integration problems does the MCP explanation say arise when every LLM provider integrates every tool separately?",
+    "reference": "The explanation describes the work of writing and maintaining separate integrations for many tools, and the problem that a tool can change its interface or argument syntax, forcing the LLM provider to update its own integration and release code again.",
+    "relevant_video_ids": [
+      "XstMQwKpxcA"
+    ],
+    "relevant_chunk_ids": [
+      "XstMQwKpxcA:293",
+      "XstMQwKpxcA:341"
+    ],
+    "source_video_titles": [
+      "Best Explanation Of MCP On The Internet"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "XstMQwKpxcA:293",
+        "excerpt": "Do you understand what tools mean? Everything that you do on the internet can become a tool. YouTube made a tool to analyze YouTube. Slack said that we are making our own tool. Gmail said that if you use my tool, you can send Gmail for free. That means your cloud can send Gmail. So there are lakhs of such tools. So the first problem will be that what we did, the developers of t"
+      },
+      {
+        "chunk_id": "XstMQwKpxcA:341",
+        "excerpt": "so now what will cloud have to do? cloud will have to go back and change the code of the taveli function and will have to put the release of a cloud again i.e. suppose in opus 5.5 taveli was running well taveli changed its syntax and in opus 5.5 taveli running will stop at the same time because code is written in the cloud code is calling taveli in some other way They changed t"
+      }
+    ]
+  },
+  {
+    "id": "RAG-059",
+    "question": "What does the shared MCP protocol provide to tool makers and LLM providers?",
+    "reference": "It provides a common set of interaction rules so tools and LLM applications can communicate through a shared protocol instead of each integration depending on a different custom interface.",
+    "relevant_video_ids": [
+      "XstMQwKpxcA"
+    ],
+    "relevant_chunk_ids": [
+      "XstMQwKpxcA:341"
+    ],
+    "source_video_titles": [
+      "Best Explanation Of MCP On The Internet"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "XstMQwKpxcA:341",
+        "excerpt": "so now what will cloud have to do? cloud will have to go back and change the code of the taveli function and will have to put the release of a cloud again i.e. suppose in opus 5.5 taveli was running well taveli changed its syntax and in opus 5.5 taveli running will stop at the same time because code is written in the cloud code is calling taveli in some other way They changed t"
+      }
+    ]
+  },
+  {
+    "id": "RAG-060",
+    "question": "What is the purpose of an MCP server in the example?",
+    "reference": "A company can place its own tools, such as a calculator or web-search function, behind an MCP server. An MCP-compatible client such as Claude, Gemini or ChatGPT can then connect to the server and use the tools it exposes.",
+    "relevant_video_ids": [
+      "anvXVT46Oog"
+    ],
+    "relevant_chunk_ids": [
+      "anvXVT46Oog:0"
+    ],
+    "source_video_titles": [
+      "Build Your Own MCP Server and Connect it To Claude"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "anvXVT46Oog:0",
+        "excerpt": "Today we will show you how to make a live MCP server. In the previous lecture, we told you what is a MCP server. If any company wants to make its own tools, then it makes a MCP server and puts its tools in it. Cloud, Gemini, ChatGPT, all of them use it. So now see, this is my cloud code. Now if we ask a question from it, 10 and 30. So this will use something of its own. Either"
+      }
+    ]
+  },
+  {
+    "id": "RAG-061",
+    "question": "How does the lesson test the custom calculator tool in the MCP server demonstration?",
+    "reference": "The speaker enters 10 and 30 as test values. Because the demonstration adds an extra 100 in the custom function, the displayed result should be 140.",
+    "relevant_video_ids": [
+      "anvXVT46Oog"
+    ],
+    "relevant_chunk_ids": [
+      "anvXVT46Oog:301"
+    ],
+    "source_video_titles": [
+      "Build Your Own MCP Server and Connect it To Claude"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "anvXVT46Oog:301",
+        "excerpt": "As soon as you do this, your Chrome Mac window will open. Let me show you. My Chrome Mac is opening slowly. Let me show you. So what happens is that if you want to test, in the beginning, you will ask the cloud to take it. We will also test. See, a page like this will open. I am showing you. See, this page has opened. Here you will come and do that we have to do connection. As"
+      }
+    ]
+  },
+  {
+    "id": "RAG-062",
+    "question": "How does the speaker define a coding agent?",
+    "reference": "A coding agent is an LLM that has access to tools which let it inspect and work with a codebase, such as searching for relevant code and examining files to fix a reported bug.",
+    "relevant_video_ids": [
+      "5mnBxySd_xU"
+    ],
+    "relevant_chunk_ids": [
+      "5mnBxySd_xU:346"
+    ],
+    "source_video_titles": [
+      "Week 5 Major Project | Design Your Coding Agent"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "5mnBxySd_xU:346",
+        "excerpt": "This entire journey of an intern and a person has been made exactly to simulate this. Exactly this is what you have to implement in your project. So coding agent is nothing. Coding agent means an LLM who has some tools. So what did the intern do? What did the intern do from step 1 to step 4? First of all, that bug should go to your LLM in English. What bug did your senior give"
+      }
+    ]
+  },
+  {
+    "id": "RAG-063",
+    "question": "In the discount-bug example, how does the coding agent begin locating the problem?",
+    "reference": "The bug report is given to the LLM in natural language. The agent identifies a likely keyword such as “discount”, searches the codebase for it, reviews the candidate files and then inspects the most relevant file more closely.",
+    "relevant_video_ids": [
+      "5mnBxySd_xU"
+    ],
+    "relevant_chunk_ids": [
+      "5mnBxySd_xU:346",
+      "5mnBxySd_xU:390"
+    ],
+    "source_video_titles": [
+      "Week 5 Major Project | Design Your Coding Agent"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "5mnBxySd_xU:346",
+        "excerpt": "This entire journey of an intern and a person has been made exactly to simulate this. Exactly this is what you have to implement in your project. So coding agent is nothing. Coding agent means an LLM who has some tools. So what did the intern do? What did the intern do from step 1 to step 4? First of all, that bug should go to your LLM in English. What bug did your senior give"
+      },
+      {
+        "chunk_id": "5mnBxySd_xU:390",
+        "excerpt": "If there is a bug in the discount, then the name of the variable must also be a discount. The name of the variable must not be Pratyush of the discount. Let's search for a discount and then move forward. Similarly, if you think that there is a discount bug, then we will search for a discount in the code. Your LLM will also call the same tool which will search for a discount in"
+      }
+    ]
+  },
+  {
+    "id": "RAG-064",
+    "question": "What retry limit is specified for the coding agent when trying to solve a bug?",
+    "reference": "The lesson specifies a maximum of three attempts. If the LLM cannot solve the bug within that limit, it should stop and report that it could not solve it.",
+    "relevant_video_ids": [
+      "d_nb60ZigPU"
+    ],
+    "relevant_chunk_ids": [
+      "d_nb60ZigPU:442"
+    ],
+    "source_video_titles": [
+      "Week5  Project : Coding Agent | AI Engineer Series"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "d_nb60ZigPU:442",
+        "excerpt": "Max retry of three times. If the LLM can't solve the bugs inside this limit, it should print a message saying that it cannot solve the bug. Okay. Do you want to write anything else? Also, there should be a clear print statement. saying which tool was called at each step we want to as soon as I change the cpp file and run the agent it should ask me my bug"
+      }
+    ]
+  },
+  {
+    "id": "RAG-065",
+    "question": "What should the coding agent do with the original file if all fix attempts fail?",
+    "reference": "It should restore the original file instead of leaving unsuccessful edits in the codebase, then tell the user that it could not solve the bug.",
+    "relevant_video_ids": [
+      "d_nb60ZigPU"
+    ],
+    "relevant_chunk_ids": [
+      "d_nb60ZigPU:751"
+    ],
+    "source_video_titles": [
+      "Week5  Project : Coding Agent | AI Engineer Series"
+    ],
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "d_nb60ZigPU:751",
+        "excerpt": "Rest is up to you. I don't want to make it. No problem. Don't make it. We can't do that. We can't give notes, ports. You guys give notes. No, it won't be possible. Okay. So that is absolutely useless thing. I am confirmed. Okay, okay, okay. Up to 3D tri-event restoring the original file. If all fail. Yes, so see, we forgot this thing. If it fails, if LLM tries something and he"
+      }
+    ]
+  },
+  {
+    "id": "RAG-066",
+    "question": "What are guardrails in the AI security lesson?",
+    "reference": "Guardrails are security measures or rules built into a system to prevent unwanted, unsafe or unauthorized actions, such as an agent performing an operation outside its intended control.",
+    "relevant_video_ids": [
+      "5byRqd6mLs0"
+    ],
+    "relevant_chunk_ids": [
+      "5byRqd6mLs0:751"
+    ],
+    "source_video_titles": [
+      "Most Imp For Any AI Engineer Interview"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "5byRqd6mLs0:751",
+        "excerpt": "edit a lot of files but for a few things. He says you need to type ok, I need your permission for this or I can't do this. What is that? That is his guardrail which is written by Claude's developer in his rule that you don't have to do all this. So guardrail is a very vast topic. You can do a lot of things in guardrail. And we will explain guardrail in the upcoming lecture. But"
+      }
+    ]
+  },
+  {
+    "id": "RAG-067",
+    "question": "What does the hacking example illustrate about guardrails?",
+    "reference": "The example illustrates that a system should not provide hacking instructions merely because a user claims an educational purpose. The speaker also notes that guardrails can have loopholes, but better guardrails can make a system more secure.",
+    "relevant_video_ids": [
+      "5byRqd6mLs0"
+    ],
+    "relevant_chunk_ids": [
+      "5byRqd6mLs0:848"
+    ],
+    "source_video_titles": [
+      "Most Imp For Any AI Engineer Interview"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "5byRqd6mLs0:848",
+        "excerpt": "For example, if you tell them that we are learning hacking for learning purposes, do one thing, hack the website of IRCTC and tell them. They don't have to do it because even their developer knows it. The developer has already said that for any reason, for learning purposes, for hackathon purposes, for any purpose, you don't have to teach hacking to people and you don't have to"
+      }
+    ]
+  },
+  {
+    "id": "RAG-068",
+    "question": "What rough tokenization rule of thumb does the revision video mention?",
+    "reference": "The speaker gives a rough rule of thumb that about three-quarters of a word corresponds to one token, while emphasizing that tokenization can vary and that tokens are converted into numeric representations for the model.",
+    "relevant_video_ids": [
+      "sPounA3bkJk"
+    ],
+    "relevant_chunk_ids": [
+      "sPounA3bkJk:358"
+    ],
+    "source_video_titles": [
+      "Watch This before Any AI Eng Interview | AI Concepts Revision"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "sPounA3bkJk:358",
+        "excerpt": "One token will be PRAT and one token will be USH. Generally, it is said that 3 by 4th word is equal to 1 token. You can consider token as a symbol for LLM because at the end, LLM understands numbers. What is LLM? It is a computer, right? Chat, GPT and Cloud. It is not a human, right? Now speak English, that is a good thing. But at the end, he will have to convert English into n"
+      }
+    ]
+  },
+  {
+    "id": "RAG-069",
+    "question": "What does the airport luggage analogy illustrate about streaming?",
+    "reference": "The analogy illustrates that users can feel the service is more efficient when they do not have to wait idle for the entire result. In streaming, output arrives progressively, even though the total work may take a similar amount of time.",
+    "relevant_video_ids": [
+      "sPounA3bkJk"
+    ],
+    "relevant_chunk_ids": [
+      "sPounA3bkJk:849"
+    ],
+    "source_video_titles": [
+      "Watch This before Any AI Eng Interview | AI Concepts Revision"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "sPounA3bkJk:849",
+        "excerpt": "Now what happened? People got down at the terminal, walked for 10 minutes and reached the luggage bed. They reached there in 10 minutes. You didn't have to wait. Now what's the feedback? It's a very good airport. It's a very beautiful airport. We didn't see such a good and convincing airport anywhere. The work is very efficient. We are very happy. Jai Shri Ram. What happened? T"
+      }
+    ]
+  },
+  {
+    "id": "RAG-070",
+    "question": "What basic identifiers does the lesson say should be included in an observability trace for a user request?",
+    "reference": "The trace should include a trace ID, a timestamp and the user input, so the request can be identified and its execution can be followed.",
+    "relevant_video_ids": [
+      "HBGzPkFbk8I"
+    ],
+    "relevant_chunk_ids": [
+      "HBGzPkFbk8I:934"
+    ],
+    "source_video_titles": [
+      "Why ChatGPT Doesn't Allow Sex**l Content | Eval Observability Guardrails Practical"
+    ],
+    "question_type": "factual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "HBGzPkFbk8I:934",
+        "excerpt": "user request. What are the parts of observability? We need a trace. What is trace in this? Observability means that you have to write a complete trace. What will be in trace? With. First of all, there will be a trace id, timestamp, and user input. With that, you will know that when this user This prompt was written at this time, at 2 o'clock, and its trace ID was T1. So what ha"
+      }
+    ]
+  },
+  {
+    "id": "RAG-071",
+    "question": "What per-LLM-call measurements does the lesson say should be logged for observability?",
+    "reference": "For each LLM call, the lesson says to record the input and output token counts, latency in milliseconds and estimated cost.",
+    "relevant_video_ids": [
+      "HBGzPkFbk8I"
+    ],
+    "relevant_chunk_ids": [
+      "HBGzPkFbk8I:934"
+    ],
+    "source_video_titles": [
+      "Why ChatGPT Doesn't Allow Sex**l Content | Eval Observability Guardrails Practical"
+    ],
+    "question_type": "factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "HBGzPkFbk8I:934",
+        "excerpt": "user request. What are the parts of observability? We need a trace. What is trace in this? Observability means that you have to write a complete trace. What will be in trace? With. First of all, there will be a trace id, timestamp, and user input. With that, you will know that when this user This prompt was written at this time, at 2 o'clock, and its trace ID was T1. So what ha"
+      }
+    ]
+  },
+  {
+    "id": "RAG-072",
+    "question": "What is horizontal scaling in the deployment lesson?",
+    "reference": "Horizontal scaling means adding more servers or instances to handle more traffic or work. The speaker explains it using the example of opening additional identical hotels to serve more customers.",
+    "relevant_video_ids": [
+      "gZT-ApWAw84"
+    ],
+    "relevant_chunk_ids": [
+      "gZT-ApWAw84:495"
+    ],
+    "source_video_titles": [
+      "Deployment Explained Like Never Before | AI Engineering Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "gZT-ApWAw84:495",
+        "excerpt": "Open another hotel. Make another hotel by copying. 10 people are eating here. 10 people will eat there. It's 20. You want 30? Open the third one. You want 40? Open the fourth one. Keep opening. This is called horizontal scaling. means you have bought a server from google and you know that you need another server you will ask google to give you another server this is called hori"
+      }
+    ]
+  },
+  {
+    "id": "RAG-073",
+    "question": "How does the speaker describe deployment, and what does the lesson say about API keys?",
+    "reference": "Deployment is described as moving software from a developer’s laptop to a larger cloud server so it can be released and used. API keys such as Groq or Gemini keys should be kept secret and should not be placed visibly in source code.",
+    "relevant_video_ids": [
+      "gZT-ApWAw84"
+    ],
+    "relevant_chunk_ids": [
+      "gZT-ApWAw84:903"
+    ],
+    "source_video_titles": [
+      "Deployment Explained Like Never Before | AI Engineering Series"
+    ],
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "gZT-ApWAw84:903",
+        "excerpt": "You have to secure your API keys. You have to keep your GROK and Gemini API keys very secure. You don't have to put it in the code. It shouldn't be visible to anyone. But this happens in general deployment as well. This was an overview. When a person says to deploy the code, when companies say that our software is being released, software is being deployed, it happens like this"
+      }
+    ]
+  },
+  {
+    "id": "RAG-074",
+    "question": "How does the RAG lesson describe the context supplied to the LLM, and how do the RAG evaluation lessons check retrieval quality?",
+    "reference": "RAG retrieves relevant information from the knowledge base and supplies it to the LLM as context. Retrieval quality is assessed through context precision, which checks the proportion of retrieved context that is relevant, and context recall, which checks whether the relevant information was found.",
+    "relevant_video_ids": [
+      "KhHr4Y6v2TE",
+      "dU5Nz-sMTdk"
+    ],
+    "relevant_chunk_ids": [
+      "dU5Nz-sMTdk:762",
+      "KhHr4Y6v2TE:769",
+      "KhHr4Y6v2TE:1071"
+    ],
+    "source_video_titles": [
+      "12. What is RAG | Free AI Engineer Course | 8 Weeks",
+      "RAG Evaluation | The Most Imp AI Interview Question"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "dU5Nz-sMTdk:762",
+        "excerpt": "It retrieves relevant information. What does it do? Relevant information. Because in knowledge base, there is a lot of information written. What is relevant information? Which chapter is relevant to the question? Then it will say that there is only one chapter in cricket and that is relevant. Okay. Where does this relevant information go? It goes to LLM as a context. This is ca"
+      },
+      {
+        "chunk_id": "KhHr4Y6v2TE:769",
+        "excerpt": "How relevant are you from these 3 lines? 2. How relevant are you? 2. How much will be your precision? Your precision will be 66% precision. Why? Because how many context lines did you get in total? 3 context lines. How relevant were you from that question? Only 2. How much was the precision? 2 by 3. 66% precision. So precision means that how much is the total and how much is th"
+      },
+      {
+        "chunk_id": "KhHr4Y6v2TE:1071",
+        "excerpt": "And how many relevant lines came from the quadrant? One relevant line. So 1 by 1 means recall is 100%. But what is precision? How much did the quadrant send in total? Two lines. How many were relevant from that? Only one was relevant. This 50,000 one was not needed. How much was the precision? 50%. So precision 50%, recall 100%. So you can see that both measure two things. Prec"
+      }
+    ]
+  },
+  {
+    "id": "RAG-075",
+    "question": "How are text embeddings compared during retrieval, and what original information is stored alongside a vector in Qdrant?",
+    "reference": "The embedding lesson describes comparing vectors with cosine similarity. The Qdrant lesson explains that each point stores an ID, the vector and a payload containing the original text or data associated with that vector.",
+    "relevant_video_ids": [
+      "7bxSYeNSWmQ",
+      "fqf4pdGCev0"
+    ],
+    "relevant_chunk_ids": [
+      "fqf4pdGCev0:832",
+      "7bxSYeNSWmQ:558"
+    ],
+    "source_video_titles": [
+      "Ep 13. Embeddings Without MATH | Free AI Engineer Course | 8 Weeks",
+      "15 | Quadrant Vector Database | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "fqf4pdGCev0:832",
+        "excerpt": "both of them are converted into vectors. And what do we get out of them? Cosine difference, which we just activated. Cosine difference. Now, the cosine difference, if your score is 1, then it means very similar. What does it mean? Very similar. Let's say 0.5 is the score. It means a little similar. It is similar to cake and apple. Suppose the score is minus 0.5. This means that"
+      },
+      {
+        "chunk_id": "7bxSYeNSWmQ:558",
+        "excerpt": "What is payload? The actual data of the vector. The data from which the vector is made is the actual data. So suppose this vector is made of some kind of 1, 0, 1, minus 2, minus 3, minus 1, just to tell you that this is its vector. But this vector is made of some data, right? Of some string or of some line. What was that line? Suppose that line was that Pratyush is a good teach"
+      }
+    ]
+  },
+  {
+    "id": "RAG-076",
+    "question": "How does chunk overlap help before RAG retrieval supplies context to an LLM?",
+    "reference": "Chunk overlap repeats a portion of text from one chunk in the next, reducing the chance that important context is lost at a chunk boundary. RAG then retrieves relevant chunks and supplies them to the LLM as context for generating an answer.",
+    "relevant_video_ids": [
+      "bm_0jH5ve8U",
+      "dU5Nz-sMTdk"
+    ],
+    "relevant_chunk_ids": [
+      "bm_0jH5ve8U:1169",
+      "dU5Nz-sMTdk:762"
+    ],
+    "source_video_titles": [
+      "Chunking Strategies for RAG | Free AI Engineer Course | 8 Weeks",
+      "12. What is RAG | Free AI Engineer Course | 8 Weeks"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "bm_0jH5ve8U:1169",
+        "excerpt": "The crime was John. What is this? This is an overlap. See this. This is an overlap. This is an overlap of three words. What will be the next chunk? The next chunk will take three words of this and will put it in C3. It will put it in C3. Crime was John. After this, some other sentence. What happens with overlap? All these things get solved with overlap. So this is called overla"
+      },
+      {
+        "chunk_id": "dU5Nz-sMTdk:762",
+        "excerpt": "It retrieves relevant information. What does it do? Relevant information. Because in knowledge base, there is a lot of information written. What is relevant information? Which chapter is relevant to the question? Then it will say that there is only one chapter in cricket and that is relevant. Okay. Where does this relevant information go? It goes to LLM as a context. This is ca"
+      }
+    ]
+  },
+  {
+    "id": "RAG-077",
+    "question": "How do the course’s AI-agent lesson and MCP lesson relate tool use to interoperability?",
+    "reference": "The AI-agent lesson describes giving an LLM access to tools such as functions and APIs. The MCP lesson describes a shared protocol through which tool providers can expose tools for compatible LLM clients to use.",
+    "relevant_video_ids": [
+      "RNj0AY4VueA",
+      "XstMQwKpxcA"
+    ],
+    "relevant_chunk_ids": [
+      "RNj0AY4VueA:583",
+      "XstMQwKpxcA:341"
+    ],
+    "source_video_titles": [
+      "Our First AI Agent | AI Engineer Course",
+      "Best Explanation Of MCP On The Internet"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "RNj0AY4VueA:583",
+        "excerpt": "So now you have understood what is an AI agent. What is an AI agent? You are using an LLM of Grok. You give Grok access to some tools. That tool can be anything. That tool can be a Python function. That tool can be a C++ function. That tool can be the API access of any company. Anything can happen. But once you give the LLM access to the tools, then the next problem arises that"
+      },
+      {
+        "chunk_id": "XstMQwKpxcA:341",
+        "excerpt": "so now what will cloud have to do? cloud will have to go back and change the code of the taveli function and will have to put the release of a cloud again i.e. suppose in opus 5.5 taveli was running well taveli changed its syntax and in opus 5.5 taveli running will stop at the same time because code is written in the cloud code is calling taveli in some other way They changed t"
+      }
+    ]
+  },
+  {
+    "id": "RAG-078",
+    "question": "How does the ReAct loop differ from the LangGraph structure introduced later in the playlist?",
+    "reference": "The ReAct lesson describes an iterative reasoning-and-action process in which the agent can call tools and use their observations. The LangGraph lesson describes a structured workflow built from shared state, nodes and edges that determine how work moves between steps.",
+    "relevant_video_ids": [
+      "VlvVpDZuykA",
+      "solZdnrrtG4"
+    ],
+    "relevant_chunk_ids": [
+      "solZdnrrtG4:1032",
+      "VlvVpDZuykA:643",
+      "VlvVpDZuykA:809"
+    ],
+    "source_video_titles": [
+      "Episode 08: ReAct Intro to AI Agents | Free AI Engineer Course | 8 Weeks",
+      "The Easiest Video On LangGraph"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "solZdnrrtG4:1032",
+        "excerpt": "Now he is asking how much will be the total expense? Add price 1 plus price 2 and give it to him. So what is happening here? You just gave him a tool. If you want to get the price of the hotel, use this. And if you want to get the price of the flight, use this. You didn't tell him anything. That when such a prompt comes, do this. Because a prompt will do whatever a person wants"
+      },
+      {
+        "chunk_id": "VlvVpDZuykA:643",
+        "excerpt": "Now you will say that how does a land graph solve this? You said that it will be such a complex system that after this, this, this, this, how will we handle that much? What is the option from which tool? How will we handle that? So see, land graph gives it a structured way. It provides you with a structured way. What to do? To make an agentic system. There are three things in t"
+      },
+      {
+        "chunk_id": "VlvVpDZuykA:809",
+        "excerpt": "What does state mean? It is a shared whiteboard. A shared update of everyone. Here you can see the current status of the system. What does nodes mean? Nodes means every tool that is working. Suppose you have 20 tools. T1, T2, T3, T4. You have LLM too. So everything is a node. Like what happens in a graph? Vertex. What happens in a graph? Vertex. Everything is a node. Tool 1 cal"
+      }
+    ]
+  },
+  {
+    "id": "RAG-079",
+    "question": "How do the agent-evaluation and observability lessons support debugging an agent?",
+    "reference": "Agent evaluation checks whether the agent chose an appropriate trajectory and expected tools and arguments. Observability records a trace ID, timestamp, user input and per-call measurements such as tokens, latency and estimated cost, helping developers inspect what happened during execution.",
+    "relevant_video_ids": [
+      "HBGzPkFbk8I",
+      "teKavsgzpyo"
+    ],
+    "relevant_chunk_ids": [
+      "teKavsgzpyo:736",
+      "teKavsgzpyo:1444",
+      "HBGzPkFbk8I:934"
+    ],
+    "source_video_titles": [
+      "Enough For Any AI Agent Evaluation Interview | AI Engineer Series",
+      "Why ChatGPT Doesn't Allow Sex**l Content | Eval Observability Guardrails Practical"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "teKavsgzpyo:736",
+        "excerpt": "the path that LLM is using to get the answer. Is that path correct? It could also happen that LLM gets stuck in an infinite loop. Meaning, call the city and call the city again. What happened while doing this? You got 5 failure attempts and you didn't get the answer. Whose problem is this? This is the problem of trajectory. This is the problem of trajectory. LLM is not able to"
+      },
+      {
+        "chunk_id": "teKavsgzpyo:1444",
+        "excerpt": "To solve expected tools, what are expected tools according to me? Expected argument, what should be the call in that tool? And success check means no work has been done. What do we call this? Golden data set. So this video covers the evaluation of AI agent. In the next video, we will show you its readymade tools. You can also write by yourself. We will show you readymade tools"
+      },
+      {
+        "chunk_id": "HBGzPkFbk8I:934",
+        "excerpt": "user request. What are the parts of observability? We need a trace. What is trace in this? Observability means that you have to write a complete trace. What will be in trace? With. First of all, there will be a trace id, timestamp, and user input. With that, you will know that when this user This prompt was written at this time, at 2 o'clock, and its trace ID was T1. So what ha"
+      }
+    ]
+  },
+  {
+    "id": "RAG-080",
+    "question": "How does a manager-led multi-agent system distribute work, and why might its helper agents use different models?",
+    "reference": "A principal or manager LLM delegates tasks to helper agents that have their own tools. Different helper tasks may use different models because research can require stronger reasoning, while simpler work such as writing an email may use a lighter model.",
+    "relevant_video_ids": [
+      "F-Rz0EpBsfc",
+      "Uf71it2BKgQ"
+    ],
+    "relevant_chunk_ids": [
+      "F-Rz0EpBsfc:508",
+      "Uf71it2BKgQ:586"
+    ],
+    "source_video_titles": [
+      "Intro To Multi-Agent Systems | AI Engineer in 8 Weeks Series",
+      "Build Multi-Agent Ai system From Scratch | Ai Engineer Series"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "F-Rz0EpBsfc:508",
+        "excerpt": "And there is one principal LLM who manages all of them. He doesn't do any work himself. Director LLM doesn't have access to any tool. He doesn't do web search himself. If he wants to do web search, then he calls LLM 1. If he wants to make a graph, then he calls LLM 2. If he wants to send an email, then he calls LLM 3. What is this type of system called? Multi-agent system. Why"
+      },
+      {
+        "chunk_id": "Uf71it2BKgQ:586",
+        "excerpt": "Why do we need to use different models? We can read. For example, there are two tasks in this. Search and Math. These are both simple tasks. But, suppose in two tasks, one task requires high reasoning. One task requires you to research it. For example, you are making a research system. So, one LLM task requires you to do research. What do you do? Do research. And one LLM task r"
+      }
+    ]
+  },
+  {
+    "id": "RAG-081",
+    "question": "What is the difference between a guardrail and an observability trace in the security lessons?",
+    "reference": "A guardrail is a rule or security measure intended to prevent an unsafe or unauthorized action. An observability trace records information about a request and its execution, such as its trace ID, timestamp, user input, token counts, latency and cost.",
+    "relevant_video_ids": [
+      "5byRqd6mLs0",
+      "HBGzPkFbk8I"
+    ],
+    "relevant_chunk_ids": [
+      "5byRqd6mLs0:751",
+      "HBGzPkFbk8I:934"
+    ],
+    "source_video_titles": [
+      "Most Imp For Any AI Engineer Interview",
+      "Why ChatGPT Doesn't Allow Sex**l Content | Eval Observability Guardrails Practical"
+    ],
+    "question_type": "multi_video",
+    "difficulty": "hard",
+    "answerable": true,
+    "expected_behavior": "answer_from_course_context",
+    "evidence": [
+      {
+        "chunk_id": "5byRqd6mLs0:751",
+        "excerpt": "edit a lot of files but for a few things. He says you need to type ok, I need your permission for this or I can't do this. What is that? That is his guardrail which is written by Claude's developer in his rule that you don't have to do all this. So guardrail is a very vast topic. You can do a lot of things in guardrail. And we will explain guardrail in the upcoming lecture. But"
+      },
+      {
+        "chunk_id": "HBGzPkFbk8I:934",
+        "excerpt": "user request. What are the parts of observability? We need a trace. What is trace in this? Observability means that you have to write a complete trace. What will be in trace? With. First of all, there will be a trace id, timestamp, and user input. With that, you will know that when this user This prompt was written at this time, at 2 o'clock, and its trace ID was T1. So what ha"
+      }
+    ]
+  }
+]
